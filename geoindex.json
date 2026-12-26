@@ -3,12 +3,12 @@
     {
       "id": "2000",
       "title": "version",
-      "description": "141"
+      "description": "145"
     },
     {
       "id": "2001",
       "title": "last_update",
-      "description": ""
+      "description": "2026-12-26 17:00:00"
     },
     {
       "id": "2002",
@@ -28,7 +28,7 @@
     {
       "id": "2004",
       "title": "iptv_version",
-      "description": "19"
+      "description": "20"
     },
     {
       "id": "2005",
@@ -104,53 +104,15 @@
       "id": "2020",
       "title": "m3u_refresh_interval_days",
       "description": "7"
+    },
+    {
+      "id": "2021",
+      "title": "merge_channel_sources",
+      "description": "true"
     }
   ],
   "dynamic_tv_rows": [],
   "persian_tv": [
-    {
-      "id": "1",
-      "title": "Manoto TV",
-      "title_b_fa": "من و تو",
-      "description": "General",
-      "country_code": "IR",
-      "language_code": "fa",
-      "geo_restrictions": "",
-      "favorite": "Yes",
-      "localImageResource": "manoto",
-      "localImageResourceNightMode": "manoto_night_mode",
-      "streamingUrlReferer": "https://www.manototv.com/",
-      "maxBitRate": "2000000",
-      "httpTimeout": "2000",
-      "httpConnectTimeout": "2000",
-      "httpReadTimeout": "2000",
-      "url": "https://dh4wkqcyy8768.cloudfront.net/live.m3u8",
-      "backupUrl": "https://dh4wkqcyy8768.cloudfront.net/live_500.m3u8",
-      "castUrl": "https://dh4wkqcyy8768.cloudfront.net/live_1500.m3u8",
-      "backupId": "80001"
-    },
-    {
-      "id": "9001",
-      "title": "Manoto TV (IR)",
-      "title_b_fa": "من و تو",
-      "description": "General",
-      "country_code": "IR",
-      "language_code": "fa",
-      "geo_restrictions": "IR",
-      "favorite": "Yes",
-      "localImageResource": "manoto",
-      "localImageResourceNightMode": "manoto_night_mode",
-      "streamingUrlReferer": "https://onetv202.app",
-      "maxBitRate": "700000",
-      "httpTimeout": "2000",
-      "httpConnectTimeout": "2000",
-      "httpReadTimeout": "2000",
-      "url": "https://ca-rt.onetv.app:443/manototv/index-0.m3u8?token=onetv202",
-      "backupUrl1": "https://dh4wkqcyy8768.cloudfront.net/live_500.m3u8",
-      "castUrl2": "https://dh4wkqcyy8768.cloudfront.net/live_500.m3u8",
-      "backupUrl2": "https://mo.onetv.app/live_500.m3u8",
-      "backupId": "80001"
-    },
     {
       "id": "2",
       "title": "BBC Persian",
@@ -247,7 +209,7 @@
       "localImageResource": "iran_international",
       "serverName": "Embedded",
       "channelName": "iran_int_backup_1",
-      "url": "https://aparat.onetvapi.win/iran-live-tv/farsi-news-tv/iran-international-live",
+      "url": "https://www.aparatchii.com/farsi-news-tv/iran-international-live",
       "maxBitRate": "900000",
       "backupId": "80003"
     },
@@ -332,8 +294,7 @@
       "language_code": "fa",
       "localImageResource": "avang",
       "localImageResourceNightMode22": "avang_night_mode",
-      "url": "https://hls.avang.live/hls/stream.m3u8",
-      "backupId": "40044"
+      "url": "https://hls.avang.live/hls/stream.m3u8"
     },
     {
       "id": "6",
@@ -346,7 +307,7 @@
       "localImageResource": "radio_javan",
       "localImageResourceNightMode22": "radio_javan_night_mode",
       "maxBitRate": "2000000",
-      "url": "https://stream.rjtv.stream/live/smil:rjtv.smil/playlist.m3u8",
+      "url": "https://rjtvhls.wns.live/hls/stream.m3u8",
       "backupUrl": "https://rjtvhls.wns.live/hls/stream.m3u8"
     },
     {
@@ -424,7 +385,8 @@
       "geo_restrictions": "IR",
       "localImageResource": "tapesh",
       "maxBitRate": "1000000",
-      "url": "https://ca-rt.onetv.app:8443/TAPESH/index-0.m3u8?token=onetv202"
+      "url": "https://ca-rt.onetv.app:8443/TAPESH/index-0.m3u8?token=onetv202",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "18",
@@ -489,8 +451,7 @@
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/t2_music.png",
       "streamingUrlReferer": "https://onetv202.app",
       "url": "https://ca-rt.onetv.app/T2America/index-0.m3u8?token=onetv202",
-      "url2": "http://radio.persianvip.com:8888/;",
-      "backupId": "40016"
+      "url2": "http://radio.persianvip.com:8888/;"
     },
     {
       "id": "110",
@@ -530,8 +491,7 @@
       "url1": "https://ca-ge.onetv.app/pmc/index.m3u8",
       "streamingUrlReferer": "https://onetv202.app",
       "url": "https://ca-rt.onetv.app:8443/PMCMusic/index-0.m3u8?token=onetv202",
-      "maxBitRate": "300000",
-      "backupId": "60005"
+      "maxBitRate": "300000"
     },
     {
       "id": "142",
@@ -708,7 +668,8 @@
       "country_code": "IR",
       "language_code": "fa",
       "localImageResource": "ava_family",
-      "url": "https://ca-rt.onetv.app:8443/AVAFamily/index-0.m3u8?token=onetv202"
+      "url": "https://ca-rt.onetv.app:8443/AVAFamily/index-0.m3u8?token=onetv202",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "20",
@@ -739,12 +700,11 @@
       "streamingUrlHeaders1": "OneToken:abcxyz",
       "url0": "https://stream-live.gemonline.tv/live/gem/index.m3u8",
       "maxBitRate": "900000",
+      "streamingUrlReferer": "https://onetv202.app",
       "streamingUrlReferer1": "https://onetv202.app",
       "url9": "https://ca-rt.onetv.app/gem/index-0.m3u8?token=onetv202",
       "url2": "https://gm.onetv.app/live/gem/index.m3u8",
-      "url": "https://www.aparatchii.com/farsi-film-tv/gem-tv",
-      "serverName": "EmbeddedWebView",
-      "channelName": "gem_tv",
+      "url": "https://ca-rt.onetv.app/gem/index-0.m3u8?token=onetv202",
       "backupId": "80008"
     },
     {
@@ -764,7 +724,7 @@
       "url0": "https://stream-live.gemonline.tv/live/gem/index.m3u8",
       "maxBitRate": "900000",
       "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app:8443/gemb/index-0.m3u8?token=onetv202",
+      "url": "https://ca-rt.onetv.app:8443/gem/index-0.m3u8?token=onetv202",
       "url2": "https://gm.onetv.app/live/gemb/index.m3u8",
       "backupId": "80008"
     },
@@ -1217,7 +1177,7 @@
       "description": "Music",
       "country_code": "IR",
       "language_code": "fa",
-      "geo_restrictions": "!TR,UA",
+      "geo_restrictions": "",
       "localImageResource": "gem_24b",
       "localImageResourceNightMode": "gem_24b_night_mode",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/gem_24b.png",
@@ -1276,10 +1236,9 @@
       "streamingUrlReferer1": "https://onetv202.app",
       "url9": "https://ca-rt.onetv.app/gemtvplus/index-0.m3u8?token=onetv202",
       "url1": "https://gm.onetv.app/live/gemtvplus/index.m3u8",
-      "url": "https://www.aparatchii.com/farsi-series-tv/gem-tv-plus",
-      "serverName": "EmbeddedWebView",
-      "channelName": "gem_tv",
-      "defaultSeekTimeDiff1": "14000"
+      "url": "https://ca-rt.onetv.app/gemtvplus/index-0.m3u8?token=onetv202",
+      "defaultSeekTimeDiff1": "14000",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "124",
@@ -1299,10 +1258,9 @@
       "streamingUrlReferer1": "https://onetv202.app",
       "url9": "https://ca-rt.onetv.app/gemseriesplus/index-0.m3u8?token=onetv202",
       "url1": "https://gm.onetv.app/live/gemseriesplus/index.m3u8",
-      "url": "https://www.aparatchii.com/farsi-series-tv/gem-series-plus",
-      "serverName": "EmbeddedWebView",
-      "channelName": "gem_series",
-      "defaultSeekTimeDiff1": "14000"
+      "url": "https://ca-rt.onetv.app/gemseriesplus/index-0.m3u8?token=onetv202",
+      "defaultSeekTimeDiff1": "14000",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "125",
@@ -1322,10 +1280,9 @@
       "streamingUrlReferer1": "https://onetv202.app",
       "url9": "https://ca-rt.onetv.app/gemdramaplus/index-0.m3u8?token=onetv202",
       "url1": "https://gm.onetv.app/live/gemdramaplus/index.m3u8",
-      "url": "https://www.aparatchii.com/farsi-film-tv/gem-drama-plus",
-      "serverName": "EmbeddedWebView",
-      "channelName": "gem_drama",
-      "defaultSeekTimeDiff1": "14000"
+      "url": "https://ca-rt.onetv.app/gemdramaplus/index-0.m3u8?token=onetv202",
+      "defaultSeekTimeDiff1": "14000",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "133",
@@ -1369,10 +1326,9 @@
       "streamingUrlReferer1": "https://onetv202.app",
       "url9": "https://ca-rt.onetv.app/gemriverplus/index-0.m3u8?token=onetv202",
       "url1": "https://gm.onetv.app/live/gemriverplus/index.m3u8",
-      "url": "https://www.aparatchii.com/farsi-series-tv/gem-river-plus",
-      "serverName": "EmbeddedWebView",
-      "channelName": "gem_river",
-      "defaultSeekTimeDiff1": "14000"
+      "url": "https://ca-rt.onetv.app/gemriverplus/index-0.m3u8?token=onetv202",
+      "defaultSeekTimeDiff1": "14000",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "128",
@@ -1392,10 +1348,9 @@
       "streamingUrlReferer1": "https://onetv202.app",
       "url9": "https://ca-rt.onetv.app/gemrubixplus/index-0.m3u8?token=onetv202",
       "url1": "https://gm.onetv.app/live/gemrubixplus/index.m3u8",
-      "url": "https://www.aparatchii.com/farsi-series-tv/gem-rubix-plus",
-      "serverName": "EmbeddedWebView",
-      "channelName": "gem_rubix",
-      "defaultSeekTimeDiff1": "14000"
+      "url": "https://ca-rt.onetv.app/gemrubixplus/index-0.m3u8?token=onetv202",
+      "defaultSeekTimeDiff1": "14000",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "21",
@@ -1448,8 +1403,7 @@
       "localImageResource": "persiana_sonnati_1",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/persiana_sonnati_1.png",
       "url": "https://sonhls.persiana.live/hls/stream.m3u8",
-      "backupUrl": "https://ca.onetvapi.win:8443/sonhls.persiana.live/hls/stream.m3u8?token=onetv202",
-      "backupId": "40023"
+      "backupUrl": "https://ca.onetvapi.win:8443/sonhls.persiana.live/hls/stream.m3u8?token=onetv202"
     },
     {
       "id": "90",
@@ -1641,7 +1595,8 @@
       "localImageResource": "itc_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/itc_tv.png",
       "streamingUrlReferer": "https://player.castr.com/",
-      "url": "https://stream.castr.com/6762194902ac17bd275d775c/live_4f894a10bcd811efba81b178a13fa3de/index.m3u8"
+      "url": "https://stream.castr.com/6762194902ac17bd275d775c/live_4f894a10bcd811efba81b178a13fa3de/index.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "144",
@@ -1665,7 +1620,8 @@
       "localImageResource": "afra_series",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/afra_series.png",
       "url": "https://afrashls.wns.live/hls/stream.m3u8",
-      "backupUrl": "https://ca.onetvapi.win:8443/afrashls.wns.live/hls/stream.m3u8?token=onetv202"
+      "backupUrl": "https://ca.onetvapi.win:8443/afrashls.wns.live/hls/stream.m3u8?token=onetv202",
+      "geo_restrictions": ""
     },
     {
       "id": "58",
@@ -1687,8 +1643,7 @@
       "language_code": "fa",
       "localImageResource": "khatereh_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/khatereh_tv.png",
-      "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app/Khatereh/index-0.m3u8?token=onetv202"
+      "url": "https://stream.khatereh.online/LiveApp/streams/jWF37YKCgZ0FSYTR86368797449.m3u8"
     },
     {
       "id": "40096",
@@ -1711,7 +1666,7 @@
       "description": "General",
       "country_code": "IR",
       "language_code": "fa",
-      "geo_restrictions": "!IR",
+      "geo_restrictions": "",
       "localImageResource": "khane_honarmandan",
       "localImageResourceNightMode": "khane_honarmandan_night_mode",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/khane_honarmandan.png",
@@ -1726,7 +1681,7 @@
       "description": "General",
       "country_code": "IR",
       "language_code": "fa",
-      "geo_restrictions": "@IR",
+      "geo_restrictions": "",
       "localImageResource": "khane_honarmandan",
       "localImageResourceNightMode": "khane_honarmandan_night_mode",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/khane_honarmandan.png",
@@ -1764,7 +1719,7 @@
       "description": "Movies",
       "country_code": "IR",
       "language_code": "fa",
-      "geo_restrictions": "!IR",
+      "geo_restrictions": "",
       "localImageResource": "fx_tv",
       "url": "https://fxtvhls.wns.live/hls/stream.m3u8",
       "backupUrl": "https://ca.onetvapi.win:8443/fxtvhls.wns.live/hls/stream.m3u8?token=onetv202",
@@ -1777,7 +1732,7 @@
       "description": "Movies",
       "country_code": "IR",
       "language_code": "fa",
-      "geo_restrictions": "@IR",
+      "geo_restrictions": "",
       "localImageResource": "fx_tv",
       "url": "https://ca.onetvapi.win:8443/fxtvhls.wns.live/hls/stream.m3u8?token=onetv202",
       "backupId": "40055"
@@ -1803,7 +1758,8 @@
       "language_code": "fa",
       "geo_restrictions": "@IR",
       "localImageResource": "fx_tv",
-      "url": "https://ca.onetvapi.win:8443/toonixhls.wns.live/hls/stream.m3u8?token=onetv202"
+      "url": "https://ca.onetvapi.win:8443/toonixhls.wns.live/hls/stream.m3u8?token=onetv202",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "146",
@@ -1813,7 +1769,8 @@
       "country_code": "IR",
       "language_code": "fa",
       "localImageResource": "fx_tv",
-      "url": "https://ca-rt.onetv.app:8443/fx3tv/index-0.m3u8?token=onetv202"
+      "url": "https://ca-rt.onetv.app:8443/fx3tv/index-0.m3u8?token=onetv202",
+      "geo_restrictions": ""
     },
     {
       "id": "79",
@@ -1837,7 +1794,7 @@
       "description": "Movies",
       "country_code": "IR",
       "language_code": "fa",
-      "geo_restrictions": "!IR",
+      "geo_restrictions": "",
       "localImageResource": "icc_plus_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/icc_plus_tv.png",
       "url": "https://icchls.wns.live/hls/stream.m3u8",
@@ -1850,7 +1807,7 @@
       "description": "Movies",
       "country_code": "IR",
       "language_code": "fa",
-      "geo_restrictions": "@IR",
+      "geo_restrictions": "",
       "localImageResource": "icc_plus_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/icc_plus_tv.png",
       "url": "https://ca.onetvapi.win:8443/icchls.wns.live/hls/stream.m3u8?token=onetv202"
@@ -1878,7 +1835,8 @@
       "geo_restrictions": "@IR",
       "localImageResource": "box_247_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/box_247_tv.png",
-      "url": "https://ca.onetvapi.win:8443/hls.247box.live/hls/stream.m3u8?token=onetv202"
+      "url": "https://ca.onetvapi.win:8443/hls.247box.live/hls/stream.m3u8?token=onetv202",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "68",
@@ -1901,7 +1859,8 @@
       "language_code": "fa",
       "geo_restrictions": "@IR",
       "localImageResource": "sl_1",
-      "url": "https://ca.onetvapi.win:8443/slonehls.wns.live/hls/stream.m3u8?token=onetv202"
+      "url": "https://ca.onetvapi.win:8443/slonehls.wns.live/hls/stream.m3u8?token=onetv202",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "69",
@@ -1924,7 +1883,8 @@
       "language_code": "fa",
       "geo_restrictions": "@IR",
       "localImageResource": "sl_2",
-      "url": "https://ca.onetvapi.win:8443/sltwohls.wns.live/hls/stream.m3u8?token=onetv202"
+      "url": "https://ca.onetvapi.win:8443/sltwohls.wns.live/hls/stream.m3u8?token=onetv202",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "136",
@@ -1962,7 +1922,8 @@
       "geo_restrictions": "@IR",
       "localImageResource": "metafilm_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/metafilm_tv.png",
-      "url": "https://ca.onetvapi.win:8443/metafilmhls.wns.live/hls/stream.m3u8?token=onetv202"
+      "url": "https://ca.onetvapi.win:8443/metafilmhls.wns.live/hls/stream.m3u8?token=onetv202",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "118",
@@ -1974,7 +1935,7 @@
       "geo_restrictions": "!IR",
       "localImageResource": "today_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/today_tv.png",
-      "url": "https://todayhls.wns.live/hls/stream.m3u8",
+      "url": "https://live.ontodaytv.com/hls/ontoday.m3u8",
       "backupUrl": "https://ca.onetvapi.win:8443/todayhls.wns.live/hls/stream.m3u8?token=onetv202"
     },
     {
@@ -1987,7 +1948,7 @@
       "geo_restrictions": "@IR",
       "localImageResource": "today_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/today_tv.png",
-      "url": "https://ca.onetvapi.win:8443/todayhls.wns.live/hls/stream.m3u8?token=onetv202"
+      "url": "https://live.ontodaytv.com/hls/ontoday.m3u8"
     },
     {
       "id": "87",
@@ -2014,7 +1975,8 @@
       "localImageResource": "tapesh_2_movies",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/tapesh_2_movies.png",
       "channelName": "tapesh_2_movies",
-      "url": "https://ca-rt.onetvapi.win/T2Movies/index-0.m3u8?token=onetv202"
+      "url": "https://ca-rt.onetvapi.win/T2Movies/index-0.m3u8?token=onetv202",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "101",
@@ -2043,7 +2005,8 @@
       "channelName": "grand_cinema",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/grand_cinema.png",
       "streamingUrlReferer2": "https://onetv202.app",
-      "url": "https://ca.onetvapi.win:8443/gcinemahls.wns.live/hls/stream.m3u8?token=onetv202"
+      "url": "https://ca.onetvapi.win:8443/gcinemahls.wns.live/hls/stream.m3u8?token=onetv202",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "114",
@@ -2102,7 +2065,8 @@
       "language_code": "fa",
       "localImageResource": "cafe_tade",
       "url": "https://cafetradehls.wns.live/hls/stream.m3u8",
-      "backupUrl": "https://ca.onetvapi.win:8443/cafetradehls.wns.live/hls/stream.m3u8?token=onetv202"
+      "backupUrl": "https://ca.onetvapi.win:8443/cafetradehls.wns.live/hls/stream.m3u8?token=onetv202",
+      "geo_restrictions": ""
     },
     {
       "id": "152",
@@ -2113,7 +2077,8 @@
       "language_code": "fa",
       "localImageResource": "cafe_tade",
       "url": "https://cafetradehls.wns.live/hls/stream.m3u8",
-      "backupUrl": "https://ca.onetvapi.win:8443/cafetradehls.wns.live/hls/stream.m3u8?token=onetv202"
+      "backupUrl": "https://ca.onetvapi.win:8443/cafetradehls.wns.live/hls/stream.m3u8?token=onetv202",
+      "geo_restrictions": ""
     },
     {
       "id": "122",
@@ -2135,7 +2100,8 @@
       "country_code": "IR",
       "language_code": "fa",
       "localImageResource": "parnian_tv",
-      "url": "https://live2.parnian.tv/hls/live/play.m3u8"
+      "url": "https://live2.parnian.tv/hls/live/play.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "72",
@@ -2157,7 +2123,8 @@
       "localImageResource": "andisheh_tv",
       "streamingUrlReferer": "https://onetv202.app",
       "streamingUrlOrigin": "https://www-andishehlive-com.filesusr.com",
-      "url": "https://ca-rt.onetv.app/Andisheh/index-0.m3u8?token=onetv202"
+      "url": "https://ca-rt.onetv.app/Andisheh/index-0.m3u8?token=onetv202",
+      "geo_restrictions": ""
     },
     {
       "id": "108",
@@ -2206,7 +2173,8 @@
       "localImageResource": "kalemeh_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/kalemeh_tv.png",
       "maxBitRate": "1000000",
-      "url": "https://ca-rt.onetv.app:8443/kalemehtv/index-0.m3u8?token=onetv202"
+      "url": "https://ca-rt.onetv.app:8443/kalemehtv/index-0.m3u8?token=onetv202",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "92",
@@ -2217,11 +2185,7 @@
       "language_code": "fa",
       "localImageResource": "pars_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/pars_tv.png",
-      "streamingUrlReferer": "https://parstv.tv/",
-      "serverName": "EmbeddedWebView",
-      "channelName": "pars_tv",
-      "defaultSeekTimeDiff1": "14000",
-      "url": "https://www.aparatchii.com/iran-live-tv/politics-live-tv/pars-tv"
+      "url": "https://livestream.5centscdn.com/parstvtvweb1/e8ac8f595b3003ea3d22178c05c67593.sdp/playlist.m3u8"
     },
     {
       "id": "105",
@@ -2272,7 +2236,8 @@
       "localImageResource": "iran_e_farda",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/iran_e_farda.png",
       "url": "https://ca.onetvapi.win:8443/hls.iranfarda.live/hls/stream.m3u8?token=onetv202",
-      "backupId": "40093"
+      "backupId": "40093",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "117",
@@ -2296,7 +2261,7 @@
       "geo_restrictions": "@IR",
       "localImageResource": "mihan_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/mihan_tv.png",
-      "url": "https://ca.onetvapi.win:8443/iptv.mihantv.com/mihantv/playlist_src/index.m3u8?token=onetv202"
+      "url": "https://iptv.mihantv.com/mihantv/playlist.m3u8"
     },
     {
       "id": "104",
@@ -2370,7 +2335,8 @@
       "language_code": "fa",
       "geo_restrictions": "@IR",
       "localImageResource": "bravo_farsi",
-      "url": "https://ca.onetvapi.win:8443/bravoohls.wns.live/hls/stream.m3u8?token=onetv202"
+      "url": "https://ca.onetvapi.win:8443/bravoohls.wns.live/hls/stream.m3u8?token=onetv202",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "73",
@@ -2393,7 +2359,7 @@
       "language_code": "fa",
       "geo_restrictions": "!IR",
       "localImageResource": "your_time_tv",
-      "url": "https://hls.yourtime.live/hls/stream.m3u8"
+      "url": "https://live.yourtime.tv/hls/stream.m3u8"
     },
     {
       "id": "90074",
@@ -2404,7 +2370,7 @@
       "language_code": "fa",
       "geo_restrictions": "@IR",
       "localImageResource": "your_time_tv",
-      "url": "https://ca.onetvapi.win:8443/hls.yourtime.live/hls/stream.m3u8?token=onetv202"
+      "url": "https://live.yourtime.tv/hls/stream.m3u8"
     },
     {
       "id": "139",
@@ -2417,7 +2383,7 @@
       "localImageResourceNightMode": "novintv_night_mode",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/novintv.png",
       "remoteImageResourceNightMode": "https://cdnw-onetv.github.io/logo/novintv_night_mode.png",
-      "url": "https://novin-tv.icdndhcp.com/hls/playlist.m3u8"
+      "url": "https://stream.novin.live/hls/playlist.m3u8"
     },
     {
       "id": "70",
@@ -2557,7 +2523,8 @@
       "language_code": "fa",
       "localImageResource": "radio_hamrah",
       "url": "http://192.34.153.102:8000/RadioHAMRAH.mp3",
-      "url2": "http://streema.com/radios/play/KTWV_HD3?autoplay=true&webview=1"
+      "url2": "http://streema.com/radios/play/KTWV_HD3?autoplay=true&webview=1",
+      "geo_restrictions": ""
     },
     {
       "id": "143",
@@ -2579,7 +2546,8 @@
       "localImageResource": "radio_yar",
       "url": "http://192.34.153.102:8000/RadioYAR.mp3",
       "url3": "https://shoutcast.glwiz.com/RadioYAR.mp3",
-      "backupUrl": "https://stream.zeno.fm/rkd0a9e5rm0uv?type=mp3"
+      "backupUrl": "https://stream.zeno.fm/rkd0a9e5rm0uv?type=mp3",
+      "geo_restrictions": ""
     },
     {
       "id": "202",
@@ -2647,7 +2615,8 @@
       "language_code": "ku",
       "favorite": "Yes",
       "localImageResource": "kurdmax_tv",
-      "url": "https://6476e46b58f91.streamlock.net/liveTrans/KURDB3388/playlist.m3u8",
+      "streamingUrlReferer": "https://kurdmax.tv/",
+      "url": "https://stream.kurdmax.tv/app/kurdmax-sorani1/ts:playlist.m3u8",
       "backupId": "40303"
     },
     {
@@ -2672,7 +2641,8 @@
       "localImageResource": "kurdmax_show_tv",
       "url": "https://6476e46b58f91.streamlock.net/liveTrans/SHOWS123/playlist.m3u8",
       "backupUrl": "https://5aa8c7549bfa9.streamlock.net/liveTrans/SHOW1/playlist.m3u8",
-      "backupId": "40304"
+      "backupId": "40304",
+      "geo_restrictions": ""
     },
     {
       "id": "40304",
@@ -2703,7 +2673,8 @@
       "url0": "http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/@kurdmaxmusic/live",
       "backupUrl": "http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/live/UfFtBsVn0qo",
       "url3": "http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/channel/UCKHF91NlYF3CqsrboZbFNuA/live",
-      "url2": "https://5aa8c7549bfa9.streamlock.net/music/livestream/playlist.m3u8"
+      "url2": "https://5aa8c7549bfa9.streamlock.net/music/livestream/playlist.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "306",
@@ -2725,7 +2696,8 @@
       "country_code": "IQ",
       "language_code": "ku",
       "localImageResource": "nrt_tv",
-      "url": "https://media.streambrothers.com:1936/8226/8226/playlist.m3u8"
+      "url": "https://media.streambrothers.com:1936/8226/8226/playlist.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "335",
@@ -2811,7 +2783,8 @@
       "localImageResource": "azhin_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/azhin_tv.png",
       "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app/hls/azhintv/index.m3u8?token=onetv202"
+      "url": "https://ca-rt.onetv.app/hls/azhintv/index.m3u8?token=onetv202",
+      "geo_restrictions": ""
     },
     {
       "id": "341",
@@ -2835,8 +2808,7 @@
       "geo_restrictions": "",
       "localImageResource": "net_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/net_tv.png",
-      "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app/NetTV/index-0.m3u8?token=onetv202"
+      "url": "https://nethls.wns.live/hls/stream.m3u8"
     },
     {
       "id": "310",
@@ -2845,7 +2817,7 @@
       "description": "General",
       "language_code": "ku",
       "localImageResource": "sterk_tv",
-      "url": "https://5dab1db4b25fe.streamlock.net/sterk/sterktv/playlist.m3u8"
+      "url": "https://zindi.sterk.tv/live/sterk.m3u8"
     },
     {
       "id": "327",
@@ -2892,7 +2864,7 @@
       "country_code": "IQ",
       "language_code": "ku",
       "localImageResource": "kurd_channel",
-      "url": "https://cdn.northtelecom.org/KurdChannel.m3u8",
+      "url": "https://kurdchhls.wns.live/hls/stream.m3u8",
       "backupId": "4313"
     },
     {
@@ -2958,7 +2930,8 @@
       "localImageResource": "waar_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/waar_tv.png",
       "channelName": "waar_tv",
-      "url": "https://c2.radioboss.fm:18564/stream?type=mp3"
+      "url": "https://c2.radioboss.fm:18564/stream?type=mp3",
+      "geo_restrictions": ""
     },
     {
       "id": "328",
@@ -2969,7 +2942,7 @@
       "language_code": "ku",
       "localImageResource": "kurdistan_24",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/kurdistan_24.png",
-      "url": "https://d1x82nydcxndze.cloudfront.net/live/index.m3u8"
+      "url": "https://hlspackager.akamaized.net/live/DB/K24/HLS/K24.m3u8"
     },
     {
       "id": "316",
@@ -2979,7 +2952,8 @@
       "country_code": "IQ",
       "language_code": "ku",
       "localImageResource": "kurdmax_tv",
-      "url": "https://6476e46b58f91.streamlock.net/liveTrans/KURDS2211/playlist.m3u8",
+      "streamingUrlReferer": "https://kurdmax.tv/",
+      "url": "https://stream.kurdmax.tv/app/kurdmax-kurmanji2/ts:playlist.m3u8",
       "backupUrl": "http://31.14.40.139:1935/liveTrans/ngrp:myStream_all/playlist.m3u8",
       "backupId": "303"
     },
@@ -2993,7 +2967,8 @@
       "localImageResource": "kurdmax_show_tv",
       "url": "https://6476e46b58f91.streamlock.net/liveTrans/SHOWB234/playlist.m3u8",
       "backupUrl": "https://5aa8c7549bfa9.streamlock.net/liveTrans/SHOW2/playlist.m3u8",
-      "backupId": "304"
+      "backupId": "304",
+      "geo_restrictions": ""
     },
     {
       "id": "332",
@@ -3024,7 +2999,8 @@
       "streamingUrlExpireTime": "200",
       "url": "https://ca-rt.onetvapi.win/Ronahi/index-0.m3u8?token=onetv202",
       "url0": "http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/channel/UCRFsdjLlRXEiC62lUNtlGQg/live",
-      "backupId": "4332"
+      "backupId": "4332",
+      "streamingUrlReferer": "https://onetv202.app"
     },
     {
       "id": "333",
@@ -3052,7 +3028,8 @@
       "channelName": "medya_haber_tv",
       "url": "https://www.youtube.com/watch?v=02SCNSav_oc",
       "url0": "http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/watch?v=AKwAGzZJkmg",
-      "backupUrl": "https://muzkurd.com/Medya/live15/playlist.m3u8"
+      "backupUrl": "https://muzkurd.com/Medya/live15/playlist.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "323",
@@ -3095,7 +3072,8 @@
       "country_code": "TR",
       "language_code": "ku",
       "localImageResource": "med_muzik",
-      "url": "https://med-musik.icdndhcp.com/live3/live3.m3u8"
+      "url": "https://med-musik.icdndhcp.com/live3/live3.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "318",
@@ -3132,7 +3110,8 @@
       "language_code": "ku",
       "localImageResource": "voa_kurdi",
       "url2": "https://voa-lh.akamaihd.net/i/voa_mpls_tvmc3_3@320295/master.m3u8",
-      "url": "https://voa-ingest.akamaized.net/dash/live/2035123/154_224L/manifest.mpd?mp3=mp3"
+      "url": "https://voa-ingest.akamaized.net/dash/live/2035123/154_224L/manifest.mpd?mp3=mp3",
+      "geo_restrictions": ""
     },
     {
       "id": "314",
@@ -3171,7 +3150,7 @@
       "url": "https://www.atv.com.tr/canli-yayin",
       "url0": "http://ythls-v3.onrender.com/channel/UCUVZ7T_kwkxDOGFcDlFI-hg.m3u8",
       "maxBitRate": "3000000",
-      "backupId": "4622"
+      "backupId": "704"
     },
     {
       "id": "705",
@@ -3212,8 +3191,7 @@
       "localImageResource": "showtv",
       "serverName": "EmbeddedWebView",
       "channelName": "showtv",
-      "url": "https://m.showtv.com.tr/canli-yayin",
-      "backupId": "4603"
+      "url": "https://m.showtv.com.tr/canli-yayin"
     },
     {
       "id": "604",
@@ -3225,8 +3203,7 @@
       "localImageResource": "showmax",
       "serverName": "EmbeddedWebView",
       "channelName": "showmax",
-      "url": "https://showmax.com.tr/canliyayin",
-      "backupId": "4604"
+      "url": "https://showmax.com.tr/canliyayin"
     },
     {
       "id": "605",
@@ -3238,8 +3215,7 @@
       "localImageResource": "showturk",
       "serverName": "EmbeddedWebview",
       "channelName": "showturk",
-      "url": "https://www.showturk.com.tr/canliyayin",
-      "backupId": "4605"
+      "url": "https://www.showturk.com.tr/canliyayin"
     },
     {
       "id": "635",
@@ -3295,26 +3271,7 @@
       "serverName": "Embedded",
       "channelName": "a_tv_backup",
       "streamingUrlReferer": "https://www.atv.com.tr/",
-      "url": "https://securevideotoken.tmgrup.com.tr/webtv/secure?289881&url=https%3A%2F%2Ftrkvz.daioncdn.net%2Fatv%2Fatv.m3u8%3Fce%3D3%26app%3Dd1ce2d40-5256-4550-b02e-e73c185a314e",
-      "backupId": "4622"
-    },
-    {
-      "id": "4622",
-      "title": "ATV (Backup 2)",
-      "title_b_fa": "ای تی وی",
-      "title_b_tr": "ATV (Yedekleme 2)",
-      "description": "General",
-      "country_code": "TR",
-      "language_code": "tr",
-      "geo_restrictions": "",
-      "localImageResource": "a_tv",
-      "streamingUrlExpireTime": "200",
-      "serverName2": "Embedded",
-      "channelName2": "a_tv_b2",
-      "url": "https://www.youtube.com/embed/pLI2z0MLOck?autoplay=1&webview=1",
-      "url1": "https://www.youtube.com/channel/UCUVZ7T_kwkxDOGFcDlFI-hg/live",
-      "url0": "http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/channel/UCUVZ7T_kwkxDOGFcDlFI-hg/live",
-      "maxBitRate": "3000000"
+      "url": "https://securevideotoken.tmgrup.com.tr/webtv/secure?289881&url=https%3A%2F%2Ftrkvz.daioncdn.net%2Fatv%2Fatv.m3u8%3Fce%3D3%26app%3Dd1ce2d40-5256-4550-b02e-e73c185a314e"
     },
     {
       "id": "4601",
@@ -3431,8 +3388,7 @@
       "localImageResource": "cnn_turk",
       "serverName": "EmbeddedWebView",
       "channelName": "cnn_turk_1",
-      "url": "https://www.cnnturk.com/canli-yayin",
-      "backupId": "4639"
+      "url": "https://www.cnnturk.com/canli-yayin"
     },
     {
       "id": "653",
@@ -3560,7 +3516,7 @@
       "country_code": "TR",
       "language_code": "tr",
       "localImageResource": "trt_cocuk",
-      "url": "https://tv-trtcocuk.live.trt.com.tr/master.m3u8"
+      "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
     },
     {
       "id": "699",
@@ -3573,7 +3529,8 @@
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/cartoon_network_tr.png",
       "channelName": "cartoon_network",
       "serverName": "EmbeddedWebView",
-      "url": "https://tr.canlitv.services/cartoon-network"
+      "url": "https://tr.canlitv.services/cartoon-network",
+      "geo_restrictions": ""
     },
     {
       "id": "700",
@@ -3728,9 +3685,7 @@
       "country_code": "TR",
       "language_code": "tr",
       "localImageResource": "tempo_tv",
-      "serverName": "EmbeddedWebView",
-      "channelName": "tempo_tv",
-      "url": "https://tempo-tv.com/"
+      "url": "https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8"
     },
     {
       "id": "606",
@@ -3787,7 +3742,8 @@
       "streamingUrlPattern1": "https:([^\"';]*?).m3u8([^\"';]*?)[\\\"'&]",
       "serverName": "EmbeddedWebView",
       "channelName": "teleon_tv",
-      "url": "https://vipotv.com/teleon-tv/"
+      "url": "https://vipotv.com/teleon-tv/",
+      "geo_restrictions": ""
     },
     {
       "id": "701",
@@ -3824,7 +3780,8 @@
       "localImageResource": "cem_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/cem_tv.png",
       "maxBitRate": "4000000",
-      "url": "https://tv.cemtv.net:19360/cemtv/cemtv.m3u8"
+      "url": "https://tv.cemtv.net:19360/cemtv/cemtv.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "7013",
@@ -3945,7 +3902,7 @@
       "geo_restrictions": "",
       "localImageResource": "cine5_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/cine5_tv.png",
-      "url": "https://cdn-cine5tv.yayin.com.tr/cine5tv/cine5tv/playlist.m3u8"
+      "url": "https://host.onlineradyotv.net:8081/cine5tv/index.m3u8"
     },
     {
       "id": "697",
@@ -4035,11 +3992,9 @@
       "language_code": "tr",
       "localImageResource": "tele_1_tv",
       "geo_restrictions": "",
-      "serverName": "Embedded",
-      "channelName": "tele_1_tv",
       "streamingUrlReferer": "https://canlitv.com/tele1-tv",
       "streamingUrlExpireTime": "200",
-      "url": "https://www.youtube.com/channel/UCoHnRpOS5rL62jTmSDO5Npw/live",
+      "url": "https://tele1-live.ercdn.net/tele1/tele1.m3u8",
       "url2": "https://www.youtube.com/watch?v=z6ptLHwMvuM",
       "url0": "http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/channel/UCoHnRpOS5rL62jTmSDO5Npw/live"
     },
@@ -4053,7 +4008,8 @@
       "localImageResource": "can_tv",
       "serverName": "EmbeddedWebView",
       "channelName": "can_tv",
-      "url": "https://cantv.tv/canli-yayin/"
+      "url": "https://cantv.tv/canli-yayin/",
+      "geo_restrictions": ""
     },
     {
       "id": "662",
@@ -4225,7 +4181,8 @@
       "description": "General",
       "language_code": "tr",
       "localImageResource": "sat7_turk",
-      "url": "https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist.m3u8"
+      "url": "https://svs.itworkscdn.net/sat7turklive/sat7turk.smil/playlist.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "644",
@@ -4280,7 +4237,8 @@
       "country_code": "TR",
       "language_code": "tr",
       "localImageResource": "kanal_3",
-      "url": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3guncel/playlist.m3u8"
+      "url": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3guncel/playlist.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "650",
@@ -4302,8 +4260,7 @@
       "title_b_fa": "آزاد تی وی",
       "description": "General",
       "localImageResource": "azad_tv",
-      "geo_restrictions": "",
-      "url": "http://85.132.81.184:8080/atv/index.m3u8"
+      "url": "https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8"
     },
     {
       "id": "40631",
@@ -4351,7 +4308,8 @@
       "serverName": "EmbeddedWebView",
       "url": "https://www.volotv.com/arb-tv-az-izle/",
       "url2": "https://tv.ecanlitvizle.video/embed.php?kanal=arb-az-canli",
-      "backupId": "4669"
+      "backupId": "4669",
+      "geo_restrictions": ""
     },
     {
       "id": "670",
@@ -4361,9 +4319,7 @@
       "title_b_fa": "ای آر بی ۲۴ تی وی",
       "description": "General",
       "localImageResource": "arb_24_tv",
-      "channelName": "arv_24_az_1",
-      "serverName": "EmbeddedWebView",
-      "url": "https://www.hdtvlertv.com/arb-24-tv-azerbaycan-canli-yayim/",
+      "url": "https://operativmm.az/tvs/arb24/stream/index.m3u8",
       "backupId": "40670"
     },
     {
@@ -4420,13 +4376,13 @@
     },
     {
       "id": "673",
-      "title": "AZ News TV",
+      "title": "Araz News",
       "country_code": "AZ",
       "language_code": "az",
-      "title_b_fa": "آز نیوز تی وی",
+      "title_b_fa": "آراز نیوز",
       "description": "News",
       "localImageResource": "az_news_tv",
-      "url": "https://edge1.socialsmart.tv/aznews/smil/playlist.m3u8"
+      "url": "https://arazhls.wns.live/hls/stream.m3u8"
     },
     {
       "id": "674",
@@ -4436,9 +4392,7 @@
       "title_b_fa": "آز تی وی",
       "description": "General",
       "localImageResource": "az_tv",
-      "channelName": "az_tv_az",
-      "serverName": "EmbeddedWebView",
-      "url": "https://tv.ecanlitvizle.video/az-tv-azerbaycan-tv-izle/",
+      "url": "https://operativmm.az/tvs/az/stream9/index.m3u8",
       "url2": "https://tv.ecanlitvizle.video/az-tv-azerbaycan-tv-izle/",
       "backupId": "40674"
     },
@@ -4464,7 +4418,7 @@
       "description": "General",
       "localImageResource": "baku_tv",
       "maxBitRate": "2000000",
-      "url": "https://rtmp.baku.tv/streams/bakutv.m3u8"
+      "url": "https://rtmp.baku.tv/hls/bakutv.m3u8"
     },
     {
       "id": "676",
@@ -4491,8 +4445,7 @@
       "geo_restrictions": "!IN",
       "channelName": "cbc_az1",
       "serverName": "EmbeddedWebView",
-      "url": "https://canlitv.com/cbc-tv",
-      "backupId": "40677"
+      "url": "https://canlitv.com/cbc-tv"
     },
     {
       "id": "678",
@@ -4502,9 +4455,7 @@
       "title_b_fa": "ای ال تی وی",
       "description": "General",
       "localImageResource": "el_tv_az",
-      "channelName": "el-tv-az",
-      "serverName": "EmbeddedWebView",
-      "url": "https://canlitv.com/el-tv",
+      "url": "https://live.eltv.az/live/eltv/playlist.m3u8",
       "url2": "https://tv.ecanlitvizle.video/el-tv-az-canli/"
     },
     {
@@ -4515,7 +4466,8 @@
       "title_b_fa": "گبلا تی وی",
       "description": "General",
       "localImageResource": "gabala_tv",
-      "url": "https://qebele.tv/live/stream/index.m3u8"
+      "url": "https://qebele.tv/live/stream/index.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "680",
@@ -4630,9 +4582,7 @@
       "description": "General",
       "localImageResource": "space_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/space_tv.png",
-      "channelName": "space_tv",
-      "serverName": "EmbeddedWebView",
-      "url": "https://canlitv.center/space-tv"
+      "url": "https://operativmm.az/tvs/space/stream8/index.m3u8"
     },
     {
       "id": "683",
@@ -4694,7 +4644,38 @@
       "title_b_fa": "امید تی وی",
       "description": "General",
       "localImageResource": "umid_tv_az",
-      "url": "http://cdn1-umudtv.yayin.com.tr/umudtv/ngrp:umudtv/playlist.m3u8"
+      "url": "http://cdn1-umudtv.yayin.com.tr/umudtv/ngrp:umudtv/playlist.m3u8",
+      "geo_restrictions": ""
+    },
+    {
+      "id": "691",
+      "title": "Kanal S",
+      "title_b_fa": "کانال اس",
+      "description": "General",
+      "remoteImageResource": "https://raw.githubusercontent.com/songwenhui239/Songwenhui239/refs/heads/main/Kanal%20S.png",
+      "url": "https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8",
+      "country_code": "AZ",
+      "language_code": "az"
+    },
+    {
+      "id": "710",
+      "title": "Show Plus TV",
+      "title_b_fa": "شو پلاس",
+      "description": "General",
+      "remoteImageResource": "https://i.imgur.com/Je2DGSG.jpg",
+      "url": "https://rtmp.showplus.tv/hls/myshow.m3u8",
+      "country_code": "AZ",
+      "language_code": "az"
+    },
+    {
+      "id": "711",
+      "title": "Vilayet TV",
+      "title_b_fa": "ویلایت تی وی",
+      "description": "General",
+      "remoteImageResource": "https://vilayet.tv/wp-content/uploads/elementor/thumbs/logo-q3w2md1u47q39x7d0004wqzz74xdv1glw356ex6ph0.png",
+      "url": "https://nl.livekadeh.com/hls2/vilayet.m3u8",
+      "country_code": "AZ",
+      "language_code": "az"
     }
   ],
   "arabic_tv": [
@@ -4774,7 +4755,8 @@
       "description": "News",
       "language_code": "ar",
       "localImageResource": "alhurra_tv",
-      "url": "https://mbnv-video-ingest.akamaized.net/hls/live/2038904/MBNV_ALHURRA_MAIN_HLS/merge.m3u8"
+      "url": "https://mbnv-video-ingest.akamaized.net/hls/live/2038904/MBNV_ALHURRA_MAIN_HLS/merge.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "1104",
@@ -4784,7 +4766,8 @@
       "description": "News",
       "language_code": "ar",
       "localImageResource": "asharq_news",
-      "url": "https://bcovlive-a.akamaihd.net/0b75ef0a49e24704a4ca023d3a82c2df/ap-south-1/6203311941001/playlist.m3u8"
+      "url": "https://bcovlive-a.akamaihd.net/0b75ef0a49e24704a4ca023d3a82c2df/ap-south-1/6203311941001/playlist.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "1105",
@@ -4836,7 +4819,8 @@
       "description": "News",
       "language_code": "ar",
       "localImageResource": "almaghribia_tv",
-      "url": "https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/al_maghribia_snrt/hls_snrt/index.m3u8"
+      "url": "https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/al_maghribia_snrt/hls_snrt/index.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "1111",
@@ -4901,7 +4885,8 @@
       "localImageResource": "sama_tv_syria",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/sama_tv_syria.png",
       "url": "http://157.90.243.220:1935/live/smil:mystream1.smil/playlist.m3u8",
-      "backupUrl": "http://157.90.243.220:1935/live/_definst_/smil:mystream1.smil/playlist.m3u8"
+      "backupUrl": "http://157.90.243.220:1935/live/_definst_/smil:mystream1.smil/playlist.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "1112",
@@ -4954,7 +4939,8 @@
       "streamingUrlPattern": "https:([^\"\\';]*?)/sig/([^\"\\';]*?)video.m3u8[0-9a-zA-Z\\?]",
       "url": "https://ok.ru/live/1366902775399",
       "backupUrl": "http://radioshamfm.grtvstream.com:8400/stream?type=mp3",
-      "url2": "<iframe width=\"100%\" height=\"100%\" src=\"https://ok.ru/videoembed/1366902775399?nochat=1&autoplay=1\" frameborder=\"0\" allow=\"autoplay\" allowfullscreen></iframe>"
+      "url2": "<iframe width=\"100%\" height=\"100%\" src=\"https://ok.ru/videoembed/1366902775399?nochat=1&autoplay=1\" frameborder=\"0\" allow=\"autoplay\" allowfullscreen></iframe>",
+      "geo_restrictions": ""
     },
     {
       "id": "1174",
@@ -4966,7 +4952,8 @@
       "language_code": "ar",
       "localImageResource": "sham_fm_plus",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/sham_fm_plus.png",
-      "url": "http://radioshamfm.grtvstream.com:8022/stream?type=mp3"
+      "url": "http://radioshamfm.grtvstream.com:8022/stream?type=mp3",
+      "geo_restrictions": ""
     },
     {
       "id": "1114",
@@ -4976,7 +4963,8 @@
       "description": "General",
       "language_code": "ar",
       "localImageResource": "laayoune_tv",
-      "url": "https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/al_aoula_laayoune/hls_snrt/index.m3u8"
+      "url": "https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/al_aoula_laayoune/hls_snrt/index.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "1115",
@@ -4986,7 +4974,8 @@
       "description": "General",
       "language_code": "ar",
       "localImageResource": "tamazight_tv",
-      "url": "https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/tamazight_tv8_snrt/hls_snrt/index.m3u8"
+      "url": "https://cdnamd-hls-globecast.akamaized.net/live/ramdisk/tamazight_tv8_snrt/hls_snrt/index.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "1129",
@@ -5008,7 +4997,8 @@
       "localImageResource": "alahrar_tv",
       "channelName": "alahrar_tv",
       "serverName": "EmbeddedWebView",
-      "url": "https://libyaalahrar.tv/live/"
+      "url": "https://libyaalahrar.tv/live/",
+      "geo_restrictions": ""
     },
     {
       "id": "1168",
@@ -5024,7 +5014,8 @@
       "streamingUrlOrigin": "http://www.elahmad.com",
       "channelName": "alshahed_tv",
       "serverName": "EmbeddedWebView",
-      "url": "http://www.elahmad.com/tv/mobiletv/glarb.php?id=alshahed_tv"
+      "url": "http://www.elahmad.com/tv/mobiletv/glarb.php?id=alshahed_tv",
+      "geo_restrictions": ""
     },
     {
       "id": "1131",
@@ -5035,7 +5026,8 @@
       "country_code": "AE",
       "language_code": "ar",
       "localImageResource": "abu_dhabi_tv",
-      "url": "https://live.elahmad.net/https://vo-live.cdb.cdn.orange.com/Content/Channel/AbuDhabiChannel/HLS/index.m3u8"
+      "url": "https://live.elahmad.net/https://vo-live.cdb.cdn.orange.com/Content/Channel/AbuDhabiChannel/HLS/index.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "1132",
@@ -5046,7 +5038,8 @@
       "country_code": "AE",
       "language_code": "ar",
       "localImageResource": "al_emarat_tv",
-      "url": "https://vo-live-media.cdb.cdn.orange.com/Content/Channel/EmiratesChannel/HLS/stream_01/index.m3u8"
+      "url": "https://vo-live-media.cdb.cdn.orange.com/Content/Channel/EmiratesChannel/HLS/stream_01/index.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "1133",
@@ -5066,7 +5059,7 @@
       "description": "General",
       "country_code": "AE",
       "language_code": "ar",
-      "geo_restrictions": "!AE,US",
+      "geo_restrictions": "",
       "localImageResource": "dubaione_tv",
       "url": "https://dminnvllta.cdn.mgmlcdn.com/dubaione/smil:dubaione.stream.smil/chunklist.m3u8"
     },
@@ -5078,7 +5071,7 @@
       "description": "General",
       "country_code": "AE",
       "language_code": "ar",
-      "geo_restrictions": "!AE,US,SA",
+      "geo_restrictions": "",
       "localImageResource": "dubai_tv",
       "url": "https://dmieigthvllta.cdn.mgmlcdn.com/dubaitvht/smil:dubaitv.stream.smil/chunklist.m3u8"
     },
@@ -5090,7 +5083,7 @@
       "description": "General",
       "country_code": "AE",
       "language_code": "ar",
-      "geo_restrictions": "!AE,US,SA",
+      "geo_restrictions": "",
       "localImageResource": "sama_dubai_tv",
       "url": "https://dmieigthvllta.cdn.mgmlcdn.com/samadubaiht/smil:samadubai.stream.smil/chunklist.m3u8"
     },
@@ -5102,7 +5095,7 @@
       "description": "General",
       "country_code": "AE",
       "language_code": "ar",
-      "geo_restrictions": "!AE,US,SA",
+      "geo_restrictions": "",
       "localImageResource": "dubai_zaman_tv",
       "url": "https://dmiffthftl.cdn.mangomolo.com/dubaizaman/smil:dubaizaman.stream.smil/chunklist.m3u8"
     },
@@ -5126,7 +5119,7 @@
       "description": "Sports",
       "country_code": "AE",
       "language_code": "ar",
-      "geo_restrictions": "!IN,US",
+      "geo_restrictions": "",
       "localImageResource": "dubai_sport_1",
       "url": "https://dmidspta.cdn.mgmlcdn.com/dubaisports/smil:dubaisports.stream.smil/index.m3u"
     },
@@ -5138,7 +5131,7 @@
       "description": "Sports",
       "country_code": "AE",
       "language_code": "ar",
-      "geo_restrictions": "!IN,US",
+      "geo_restrictions": "",
       "localImageResource": "dubai_sport_2",
       "url": "https://dmitwlvvll.cdn.mangomolo.com/dubaisportshd/smil:dubaisportshd.smil/index.m3u8"
     },
@@ -5150,7 +5143,7 @@
       "description": "Sports",
       "country_code": "AE",
       "language_code": "ar",
-      "geo_restrictions": "!IN,US",
+      "geo_restrictions": "",
       "localImageResource": "dubai_sport_3",
       "url": "https://dmitwlvvll.cdn.mangomolo.com/dubaisportshd5/smil:dubaisportshd5.smil/index.m3u8"
     },
@@ -5202,7 +5195,7 @@
       "description": "Sports",
       "country_code": "AE",
       "language_code": "ar",
-      "geo_restrictions": "!IN,US",
+      "geo_restrictions": "",
       "localImageResource": "dubai_racing_tv",
       "url": "https://dmithrvllta.cdn.mgmlcdn.com/dubairacing/smil:dubairacing.smil/chunklist.m3u8"
     },
@@ -5214,7 +5207,7 @@
       "description": "Sports",
       "country_code": "AE",
       "language_code": "ar",
-      "geo_restrictions": "!IN,US,AE",
+      "geo_restrictions": "",
       "localImageResource": "yas_tv",
       "channelName": "yas_sports",
       "serverName": "Embedded",
@@ -5233,7 +5226,7 @@
       "channelName": "tv1",
       "httpTimeout": "500",
       "maxBitRate": "1400000",
-      "url": "https://ncdn.telewebion.net/tv1/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/tv1/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/tv1?autoplay=1",
       "backupId": "41020",
       "castBackupId": "41020"
@@ -5248,7 +5241,7 @@
       "localImageResource": "irib_2",
       "httpTimeout": "500",
       "maxBitRate": "1400000",
-      "url": "https://ncdn.telewebion.net/tv2/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/tv2/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/tv2?autoplay=1",
       "backupId": "41021",
       "castBackupId": "41021"
@@ -5268,7 +5261,7 @@
       "httpConnectTimeout": "1000",
       "httpReadTimeout": "1000",
       "maxBitRate": "1400000",
-      "url": "https://ncdn.telewebion.net/tv3/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/tv3/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/tv3?autoplay=1",
       "backupId": "20001022",
       "castBackupId": "121022"
@@ -5291,7 +5284,7 @@
       "httpConnectTimeout": "1000",
       "httpReadTimeout": "1000",
       "url": "https://sepehrtv.ir/live/tv3",
-      "backupId": "81022"
+      "backupId": "20001022"
     },
     {
       "id": "241022",
@@ -5305,38 +5298,11 @@
       "geo_restrictions": "!IR",
       "streamingUrlReferer": "https://onetv202.app",
       "url": "https://ca-rt.onetv.app:443/IRIB3bb/index-0.m3u8?token=onetv202",
-      "backupId": "24241022"
-    },
-    {
-      "id": "24241022",
-      "title": "IRIB 3 (Server 3)",
-      "title_b_fa": "شبکه سه (سرور ۳)",
-      "localImageResource": "irib_3",
-      "description": "General",
-      "tags": "Sport",
-      "country_code": "IR",
-      "language_code": "fa",
-      "geo_restrictions": "!IR",
-      "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app:8443/IRIB3bb/index-0.m3u8?token=onetv202",
-      "backupId": "25241022"
-    },
-    {
-      "id": "25241022",
-      "title": "IRIB 3 (Server 4)",
-      "title_b_fa": "شبکه سه (سرور ۴)",
-      "localImageResource": "irib_3",
-      "description": "General",
-      "tags": "Sport",
-      "country_code": "IR",
-      "language_code": "fa",
-      "geo_restrictions": "!IR",
-      "url": "https://edge22.776740.ir.cdn.ir/hls2/tv3.m3u8",
       "backupId": "20001022"
     },
     {
       "id": "20001022",
-      "title": "IRIB 3 (Server 5)",
+      "title": "IRIB 3 (Server 3)",
       "title_b_fa": "شبکه سه",
       "title_b_tr": "IRIB 3, Sport",
       "description": "General",
@@ -5351,9 +5317,8 @@
       "maxBitRate": "1400000",
       "serverName": "EmbeddedWebView",
       "channelName": "irib3temp1",
-      "url": "https://www.aparatchii.com/iran-live-tv/farsi-irib-tv/irib3-live",
-      "hideWeb": "true",
-      "backupId": "200010221"
+      "url": "https://www.aparatchii.com/irib-live-tv/irib3-live",
+      "hideWeb": "true"
     },
     {
       "id": "1023",
@@ -5365,7 +5330,7 @@
       "localImageResource": "irib_4",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/tv4/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/tv4/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/tv4?autoplay=1",
       "backupId": "41023",
       "castBackupId": "41023"
@@ -5380,7 +5345,7 @@
       "localImageResource": "irib_5",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/tehran/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/tehran/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/tehran?autoplay=1",
       "backupId": "41024",
       "castBackupId": "41024"
@@ -5396,7 +5361,7 @@
       "localImageResourceNightMode": "irib_khabar_night_mode",
       "httpTimeout": "500",
       "maxBitRate": "1000000",
-      "url": "https://ncdn.telewebion.net/irinn/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/irinn/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/irinn?autoplay=1",
       "backupId": "90901025",
       "castBackupId": "41025"
@@ -5440,7 +5405,7 @@
       "localImageResourceNightMode": "irib_khabar_night_mode",
       "httpTimeout": "500",
       "maxBitRate": "1400000",
-      "url": "https://ncdn.telewebion.net/irinn2/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/irinn2/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/irinn2?autoplay=1",
       "backupId": "41025",
       "castBackupId": "41037"
@@ -5460,7 +5425,7 @@
       "httpConnectTimeout": "1000",
       "httpReadTimeout": "1000",
       "maxBitRate": "1400000",
-      "url": "https://ncdn.telewebion.net/varzesh/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/varzesh/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/varzesh?autoplay=1",
       "backupId": "2027",
       "castBackupId": "121026"
@@ -5496,7 +5461,7 @@
       "streamingUrlReferer": "https://www.aionet.ir/",
       "url": "https://live.aionet.ir/hls/varzesh/varzesh.m3u8",
       "maxBitRate": "2000000",
-      "backupId": "81026",
+      "backupId": "121026",
       "castBackupId": "41026"
     },
     {
@@ -5513,7 +5478,7 @@
       "httpTimeout": "4000",
       "httpConnectTimeout": "4000",
       "httpReadTimeout": "4000",
-      "url": "https://ncdn.telewebion.net/faratar/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/faratar/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/faratar?autoplay=1",
       "castBackupId": "90041029"
     },
@@ -5546,7 +5511,7 @@
       "localImageResource": "irib_tamasha",
       "httpTimeout": "500",
       "maxBitRate": "1400000",
-      "url": "https://ncdn.telewebion.net/hdtest/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/hdtest?autoplay=1",
       "castUrl": "https://live.aionet.ir/hls/tamasha/tamasha.m3u8",
       "backupId": "41027",
@@ -5562,7 +5527,7 @@
       "localImageResource": "irib_nasim",
       "httpTimeout": "500",
       "maxBitRate": "1400000",
-      "url": "https://ncdn.telewebion.net/nasim/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/nasim/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/nasim?autoplay=1",
       "castUrl": "https://live.aionet.ir/hls/nasim/nasim.m3u8",
       "backupId": "41028",
@@ -5579,7 +5544,7 @@
       "localImageResourceNightMode": "irib_amouzesh_night_mode",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/amouzesh/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/amouzesh/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/amouzesh?autoplay=1",
       "backupId": "41050",
       "castBackupId": "41057"
@@ -5594,7 +5559,7 @@
       "localImageResource": "irib_ifilmfa",
       "httpTimeout": "500",
       "maxBitRate": "1400000",
-      "url": "https://ncdn.telewebion.net/ifilm/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/ifilm/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/ifilm?autoplay=1",
       "castUrl": "https://live.aionet.ir/hls/ifilm/ifilm.m3u8",
       "backupId": "41051",
@@ -5664,7 +5629,7 @@
       "localImageResource": "irib_mostanad",
       "httpTimeout": "500",
       "maxBitRate": "1400000",
-      "url": "https://ncdn.telewebion.net/mostanad/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/mostanad/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/mostanad?autoplay=1",
       "castUrl": "https://live.aionet.ir/hls/mostanad/mostanad.m3u8",
       "backupId": "41053",
@@ -5680,7 +5645,7 @@
       "localImageResource": "irib_namayesh",
       "httpTimeout": "500",
       "maxBitRate": "1400000",
-      "url": "https://ncdn.telewebion.net/namayesh/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/namayesh?autoplay=1",
       "castUrl": "https://live.aionet.ir/hls/namayesh/namayesh.m3u8",
       "backupId": "41054",
@@ -5696,7 +5661,7 @@
       "localImageResource": "irib_quran",
       "httpTimeout": "500",
       "maxBitRate": "1400000",
-      "url": "https://ncdn.telewebion.net/quran/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/quran/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/quran?autoplay=1",
       "backupId": "41032",
       "castBackupId": "41032"
@@ -5711,7 +5676,7 @@
       "localImageResource": "irib_ofogh",
       "httpTimeout": "500",
       "maxBitRate": "1400000",
-      "url": "https://ncdn.telewebion.net/ofogh/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/ofogh/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/ofogh?autoplay=1",
       "backupId": "41055",
       "castBackupId": "41055"
@@ -5726,7 +5691,7 @@
       "localImageResource": "irib_omid",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/omid/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/omid/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/omid?autoplay=1",
       "backupId": "41056",
       "castBackupId": "41056"
@@ -5741,7 +5706,7 @@
       "localImageResource": "irib_pouya",
       "httpTimeout": "500",
       "maxBitRate": "1400000",
-      "url": "https://ncdn.telewebion.net/pooya/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/pooya/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/pooya?autoplay=1",
       "backupId": "41057",
       "castBackupId": "41057"
@@ -5756,7 +5721,7 @@
       "localImageResource": "irib_salamat",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/salamat/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/salamat/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/salamat?autoplay=1",
       "backupId": "41058",
       "castBackupId": "41058"
@@ -5771,7 +5736,7 @@
       "localImageResource": "irib_sepehr",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/sepehr/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/sepehr/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/sepehr?autoplay=1",
       "backupId": "41060",
       "castBackupId": "41060"
@@ -5786,7 +5751,7 @@
       "localImageResource": "irib_javaneh",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/javaneh/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/javaneh/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/javaneh?autoplay=1",
       "backupId": "41097",
       "castBackupId": "41097"
@@ -5801,7 +5766,7 @@
       "localImageResource": "irib_ara",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/ara/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/ara/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/ara?autoplay=1",
       "backupId": "41098",
       "castBackupId": "41098"
@@ -5817,7 +5782,7 @@
       "geo_restrictions": "!IN",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/jam/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/jam/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/jam?autoplay=1",
       "backupId": "41099",
       "castBackupId": "41099"
@@ -5832,7 +5797,7 @@
       "localImageResource": "irib_nama",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/nama/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/nama/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/nama?autoplay=1",
       "backupId": "41030",
       "castBackupId": "41030"
@@ -5847,7 +5812,7 @@
       "localImageResource": "irib_nava",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/nava/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/nava/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/nava?autoplay=1",
       "backupId": "41031",
       "castBackupId": "41031"
@@ -5863,7 +5828,7 @@
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/jame_jam.png",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/jjtv1/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/jjtv1/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/jjtv1?autoplay=1",
       "backupId": "41033",
       "castBackupId": "41033"
@@ -5879,7 +5844,7 @@
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/jame_jam.png",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/jjtv2/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/jjtv2/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/jjtv2?autoplay=1",
       "backupId": "41034",
       "castBackupId": "41034"
@@ -5895,7 +5860,7 @@
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/jame_jam.png",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/jjtv3/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/jjtv3/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/jjtv3?autoplay=1",
       "backupId": "41035",
       "castBackupId": "41035"
@@ -5910,7 +5875,7 @@
       "localImageResource": "abadan",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/abadan/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/abadan/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/abadan?autoplay=1"
     },
     {
@@ -5923,7 +5888,7 @@
       "localImageResource": "aflak",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/aflak/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/aflak/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/aflak?autoplay=1"
     },
     {
@@ -5936,7 +5901,7 @@
       "localImageResource": "aftab",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/aftab/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/aftab/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/aftab?autoplay=1"
     },
     {
@@ -5949,7 +5914,7 @@
       "localImageResource": "azarbayjan",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/azarbayjangharbi/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/azarbayjangharbi/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/azarbayjangharbi?autoplay=1"
     },
     {
@@ -5962,7 +5927,7 @@
       "localImageResource": "alborz",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/alborz/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/alborz/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/alborz?autoplay=1"
     },
     {
@@ -5975,7 +5940,7 @@
       "localImageResource": "baran",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/baran/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/baran/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/baran?autoplay=1"
     },
     {
@@ -5988,7 +5953,7 @@
       "localImageResource": "bushehr",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/bushehr/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/bushehr/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/bushehr?autoplay=1"
     },
     {
@@ -6001,7 +5966,7 @@
       "localImageResource": "dena",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/dena/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/dena/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/dena?autoplay=1"
     },
     {
@@ -6014,7 +5979,7 @@
       "localImageResource": "esfahan",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/esfahan/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/esfahan/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/esfahan?autoplay=1"
     },
     {
@@ -6027,7 +5992,7 @@
       "localImageResource": "eshragh",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/eshragh/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/eshragh/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/eshragh?autoplay=1"
     },
     {
@@ -6040,7 +6005,7 @@
       "localImageResource": "fars",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/fars/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/fars/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/fars?autoplay=1"
     },
     {
@@ -6053,7 +6018,7 @@
       "localImageResource": "golestan",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/sabz/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/sabz/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/sabz?autoplay=1"
     },
     {
@@ -6066,7 +6031,7 @@
       "localImageResource": "hamedan",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/sina/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/sina/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/sina?autoplay=1"
     },
     {
@@ -6079,7 +6044,7 @@
       "localImageResource": "hamoon",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/hamoon/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/hamoon/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/hamoon?autoplay=1"
     },
     {
@@ -6092,7 +6057,7 @@
       "localImageResource": "ilam",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/ilam/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/ilam/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/ilam?autoplay=1"
     },
     {
@@ -6105,7 +6070,7 @@
       "localImageResource": "jahanbin",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/jahanbin/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/jahanbin/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/jahanbin?autoplay=1"
     },
     {
@@ -6118,7 +6083,7 @@
       "localImageResource": "kerman",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/kerman/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/kerman/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/kerman?autoplay=1"
     },
     {
@@ -6131,7 +6096,7 @@
       "localImageResource": "kermanshah",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/zagros/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/zagros/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/zagros?autoplay=1"
     },
     {
@@ -6144,7 +6109,7 @@
       "localImageResource": "khalijefars",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/khalijefars/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/khalijefars/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/khalijefars?autoplay=1"
     },
     {
@@ -6157,7 +6122,7 @@
       "localImageResource": "khorasanjonoobi",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/khavaran/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/khavaran/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/khavaran?autoplay=1"
     },
     {
@@ -6170,7 +6135,7 @@
       "localImageResource": "khorasanrazavi",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/khorasanrazavi/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/khorasanrazavi/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/khorasanrazavi?autoplay=1"
     },
     {
@@ -6183,7 +6148,7 @@
       "localImageResource": "khorasanshomali",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/atrak/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/atrak/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/atrak?autoplay=1"
     },
     {
@@ -6196,7 +6161,7 @@
       "localImageResource": "khoozestan",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/khoozestan/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/khoozestan/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/khoozestan?autoplay=1"
     },
     {
@@ -6209,7 +6174,7 @@
       "localImageResource": "kish",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/kish/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/kish/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/kish?autoplay=1"
     },
     {
@@ -6222,7 +6187,7 @@
       "localImageResource": "kordestan",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/kordestan/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/kordestan/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/kordestan?autoplay=1"
     },
     {
@@ -6235,7 +6200,7 @@
       "localImageResource": "mahabad",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/mahabad/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/mahabad/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/mahabad?autoplay=1"
     },
     {
@@ -6248,7 +6213,7 @@
       "localImageResource": "mazandaran",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/tabarestan/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/tabarestan/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/tabarestan?autoplay=1"
     },
     {
@@ -6261,7 +6226,7 @@
       "localImageResource": "noor",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/noor/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/noor/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/noor?autoplay=1"
     },
     {
@@ -6274,7 +6239,7 @@
       "localImageResource": "qazvin",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/qazvin/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/qazvin/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/qazvin?autoplay=1"
     },
     {
@@ -6287,7 +6252,7 @@
       "localImageResource": "sabalan",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/sabalan/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/sabalan/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/sabalan?autoplay=1"
     },
     {
@@ -6300,7 +6265,7 @@
       "localImageResource": "sahand",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/sahand/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/sahand/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/sahand?autoplay=1"
     },
     {
@@ -6313,7 +6278,7 @@
       "localImageResource": "semnan",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/semnan/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/semnan/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/semnan?autoplay=1"
     },
     {
@@ -6326,7 +6291,7 @@
       "localImageResource": "taban",
       "httpTimeout": "500",
       "maxBitRate": "1600000",
-      "url": "https://ncdn.telewebion.net/taban/live/playlist.m3u8",
+      "url": "https://ncdn.telewebion.ir/taban/live/playlist.m3u8",
       "embedUrl": "https://telewebion.net/embed/live/taban?autoplay=1"
     }
   ],
@@ -6355,7 +6320,7 @@
       "description": "General",
       "country_code": "CA",
       "language_code": "en",
-      "geo_restrictions": "@CA",
+      "geo_restrictions": "",
       "localImageResource": "cbc_toronto",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/cbc_toronto.png",
       "localImageResourceNightMode": "cbc_toronto_night_mode",
@@ -6369,7 +6334,7 @@
       "description": "General",
       "country_code": "CA",
       "language_code": "en",
-      "geo_restrictions": "@CA",
+      "geo_restrictions": "",
       "localImageResource": "cbc_vancouver",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/cbc_vancouver.png",
       "localImageResourceNightMode": "cbc_vancouver_night_mode",
@@ -6383,7 +6348,7 @@
       "description": "General",
       "country_code": "CA",
       "language_code": "en",
-      "geo_restrictions": "@CA",
+      "geo_restrictions": "",
       "localImageResource": "cbc_montreal",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/cbc_montreal.png",
       "localImageResourceNightMode": "cbc_montreal_night_mode",
@@ -6397,7 +6362,7 @@
       "description": "News",
       "country_code": "CA",
       "language_code": "en",
-      "geo_restrictions": "@CA",
+      "geo_restrictions": "",
       "localImageResource": "cbc_news_explore",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/cbc_news_explore.png",
       "streamingUrlReferer": "https://www.cbc.ca/player/play/2049722435757",
@@ -6415,12 +6380,10 @@
       "country_code": "CA",
       "language_code": "en",
       "geo_restrictions": "@CA",
-      "serverName": "GlobalNews",
-      "channelName": "cQOVg6jKSvusQAfYpTrUoQ",
       "localImageResource": "global_news_national",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/global_news_national.png",
       "localImageResourceNightMode": "global_news_national_night_mode",
-      "url": "https://dai.google.com/linear/hls/pa/event"
+      "url": "https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/master.m3u8"
     },
     {
       "id": "504",
@@ -6429,7 +6392,7 @@
       "description": "News",
       "country_code": "CA",
       "language_code": "en",
-      "geo_restrictions": "@CA",
+      "geo_restrictions": "",
       "serverName": "GlobalNews",
       "channelName": "BblZeSsBRSSCtvkKRZ8XJQ",
       "localImageResource": "global_news_toronto",
@@ -6504,10 +6467,7 @@
       "language_code": "en",
       "geo_restrictions": "@CA,IR,IQ",
       "localImageResource": "sky_news",
-      "serverName": "EmbeddedWebView",
-      "channelName": "sky_news",
-      "url": "https://news.sky.com/watch-live",
-      "backupUrl": "http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/watch?v=9Auq9mYxFEE"
+      "url": "https://dash4.antik.sk/live/test_skynews/playlist.m3u8"
     },
     {
       "id": "511",
@@ -6531,7 +6491,8 @@
       "localImageResource": "tvo_kids",
       "serverName": "Embedded",
       "channelName": "TVOkids",
-      "url": "https://www.youtube.com/@TVOkids/live"
+      "url": "https://www.youtube.com/@TVOkids/live",
+      "geo_restrictions": ""
     },
     {
       "id": "525",
@@ -6540,48 +6501,42 @@
       "description": "Kids",
       "country_code": "US",
       "language_code": "en",
-      "geo_restrictions": "",
       "localImageResource": "pbs_kids",
-      "url": "https://livestream.pbskids.org/out/v1/1e3d77b418ad4a819b3f4c80ac0373b5/est.m3u8",
+      "url": "https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8",
       "backupUrl": "https://livestream.pbskids.org/out/v1/116db48616c44f41a80ea0989c336ce3/est-dash-drm.mpd"
     },
     {
       "id": "515",
-      "title": "Top Hits 2026",
-      "title_b_fa": "آهنگ های برتر ۲۰۲۴",
+      "title": "Stingray Greatest Hits",
+      "title_b_fa": "استینگری گریتست هیتز",
       "description": "Music",
       "language_code": "en",
-      "localImageResource": "music_logo",
       "streamingUrlExpireTime": "200",
-      "serverName": "Embedded",
-      "channelName": "TopHits2024",
-      "url": "https://www.youtube.com/@LiveMusicRadio/live",
-      "url0": "http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/watch?v=R24sxuY9NQk"
+      "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/master.m3u8?ads.xumo_channelId=88883053",
+      "url0": "http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/watch?v=R24sxuY9NQk",
+      "localImageResource": "music_logo"
     },
     {
       "id": "530",
-      "title": "Top Songs 2026",
-      "title_b_fa": "آهنگ های برتر ۲۰۲۴",
+      "title": "Baraza Relax",
+      "title_b_fa": "بارازا ریلکس",
       "description": "Music",
       "language_code": "en",
       "localImageResource": "music_logo",
       "streamingUrlExpireTime": "200",
-      "serverName": "Embedded",
-      "channelName": "TopSongs2024",
-      "url": "https://www.youtube.com/watch?v=0rYKbMjtnMo",
-      "url0": "http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/watch?v=R24sxuY9NQk"
+      "url": "https://rtmp.streams.ovh:1936/barazarelax/barazarelax/playlist.m3u8",
+      "url0": "http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/watch?v=R24sxuY9NQk",
+      "remoteImageResource": "https://i.imgur.com/TZ1unwF.png"
     },
     {
       "id": "516",
-      "title": "Beautiful Places on Earth",
-      "title_b_fa": "مکانهای دیدنی زمین",
-      "description": "Music",
+      "title": "Love Nature",
+      "title_b_fa": "لاو نیچر",
+      "description": "Documentary",
       "language_code": "en",
-      "localImageResource": "music_logo",
       "streamingUrlExpireTime": "200",
-      "serverName": "Embedded",
-      "channelName": "BeautifulPlacesOnEarth",
-      "url": "https://www.youtube.com/@8knaturefilm1620/live"
+      "url": "https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8",
+      "remoteImageResource": "https://tv.lovenature.com/wp-content/uploads/2024/10/LoveNature2024_Logo_full_colour-copy.png"
     },
     {
       "id": "514",
@@ -6598,15 +6553,124 @@
     },
     {
       "id": "526",
-      "title": "Music Mix",
-      "title_b_fa": "آهنگ",
+      "title": "Baraza Deep House",
+      "title_b_fa": "بارازا دیپ هاوس",
       "description": "Music",
       "language_code": "en",
       "localImageResource": "music_logo",
       "streamingUrlExpireTime": "200",
-      "serverName": "Embedded",
-      "channelName": "MusicMix2",
-      "url": "https://www.youtube.com/watch?v=36YnV9STBqc"
+      "url": "https://rtmp.streams.ovh:1936/barazarelax/barazazararelax/barazarelax/playlist.m3u8",
+      "remoteImageResource": "https://i.imgur.com/TZ1unwF.png"
+    },
+    {
+      "id": "531",
+      "title": "CBS News 24/7",
+      "title_b_fa": "سی بی اس نیوز ۲۴/۷",
+      "description": "News",
+      "country_code": "US",
+      "language_code": "en",
+      "remoteImageResource": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/CBS_News_247_logo.svg/960px-CBS_News_247_logo.svg.png",
+      "url": "https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8"
+    },
+    {
+      "id": "532",
+      "title": "TRT World",
+      "title_b_fa": "تی آر تی ورلد",
+      "description": "News",
+      "country_code": "TR",
+      "language_code": "en",
+      "remoteImageResource": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/TRT_World.svg/960px-TRT_World.svg.png",
+      "url": "https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8"
+    },
+    {
+      "id": "533",
+      "title": "Euronews English",
+      "title_b_fa": "یورونیوز انگلیسی",
+      "description": "News",
+      "country_code": "FR",
+      "language_code": "en",
+      "remoteImageResource": "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/66698907bac4421ebc533647/images/logo_20231218_175557_70.png",
+      "url": "https://dash4.antik.sk/live/test_euronews/playlist.m3u8"
+    },
+    {
+      "id": "534",
+      "title": "ABC News Australia",
+      "title_b_fa": "ای بی سی نیوز استرالیا",
+      "description": "News",
+      "country_code": "AU",
+      "language_code": "en",
+      "remoteImageResource": "https://i.imgur.com/BrW7gk8.png",
+      "url": "https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8"
+    },
+    {
+      "id": "535",
+      "title": "Sky News Australia",
+      "title_b_fa": "اسکای نیوز استرالیا",
+      "description": "News",
+      "country_code": "AU",
+      "language_code": "en",
+      "remoteImageResource": "https://i.imgur.com/ZsPb8nL.png",
+      "url": "https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8"
+    },
+    {
+      "id": "536",
+      "title": "24 Hour Free Movies",
+      "title_b_fa": "فیلم رایگان ۲۴ ساعته",
+      "description": "Movies",
+      "country_code": "US",
+      "language_code": "en",
+      "remoteImageResource": "https://i.imgur.com/iSVnzR1.png",
+      "url": "https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8"
+    },
+    {
+      "id": "537",
+      "title": "Movies!",
+      "title_b_fa": "موویز!",
+      "description": "Movies",
+      "country_code": "US",
+      "language_code": "en",
+      "remoteImageResource": "https://static.moviestvnetwork.com/images/fran_modal/franchise_modal_crime_sq.jpg",
+      "url": "https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8"
+    },
+    {
+      "id": "538",
+      "title": "Sony Movies",
+      "title_b_fa": "سونی موویز",
+      "description": "Movies",
+      "country_code": "US",
+      "language_code": "en",
+      "remoteImageResource": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png",
+      "url": "https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8"
+    },
+    {
+      "id": "539",
+      "title": "Tastemade",
+      "title_b_fa": "تیست‌مید",
+      "description": "Food",
+      "country_code": "US",
+      "language_code": "en",
+      "remoteImageResource": "https://i.imgur.com/xP7Ehn8.png",
+      "url": "https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8"
+    },
+    {
+      "id": "540",
+      "title": "Moonbug Kids",
+      "title_b_fa": "مون‌باگ کیدز",
+      "description": "Kids",
+      "country_code": "UK",
+      "language_code": "en",
+      "remoteImageResource": "https://i.imgur.com/vZHtxQb.png",
+      "url": "https://mumbai-edge.smartplaytv.in/Moonbug/index.m3u8"
+    },
+    {
+      "id": "541",
+      "title": "HappyKids",
+      "title_b_fa": "هپی کیدز",
+      "description": "Kids",
+      "country_code": "US",
+      "language_code": "en",
+      "remoteImageResource": "https://i.imgur.com/cPrUCFw.png",
+      "url": "https://mumbai-edge.smartplaytv.in/HappyKids/index.m3u8"
     }
   ],
   "afghan_tv": [
@@ -6628,7 +6692,7 @@
       "description": "News",
       "country_code": "AF",
       "language_code": "fa",
-      "geo_restrictions": "!IN",
+      "geo_restrictions": "",
       "localImageResource": "ariana_news",
       "url": "https://tgn.bozztv.com/eshgtv-dvrfl05/gin-atnnews/index.m3u8"
     },
@@ -6639,7 +6703,7 @@
       "description": "News",
       "country_code": "AF",
       "language_code": "fa",
-      "geo_restrictions": "!FR,UA,QA,US,IN",
+      "geo_restrictions": "",
       "localImageResource": "atn_news",
       "url": "https://tgn.bozztv.com/eshgtv-dvrfl05/gin-ariana/index.m3u8"
     },
@@ -6650,7 +6714,7 @@
       "description": "News",
       "country_code": "AF",
       "language_code": "fa",
-      "geo_restrictions": "!IN",
+      "geo_restrictions": "",
       "localImageResource": "tolo_news",
       "streamingUrlReferer1": "https://onetv202.app",
       "url": "https://tgn.bozztv.com/eshgtv-dvrfl05/gin-tolonews/index.m3u8",
@@ -6666,7 +6730,7 @@
       "language_code": "fa",
       "geo_restrictions": "!IN",
       "localImageResource": "rta_news",
-      "url": "https://rtatv.akamaized.net/Content/HLS/Live/channel(RTA2)/variant.m3u8"
+      "url": "https://rta-tv.akamaized.net/live/SD/RTA-2/RTA/RTA-2.m3u8"
     },
     {
       "id": "3005",
@@ -6686,7 +6750,7 @@
       "description": "General",
       "country_code": "AF",
       "language_code": "fa",
-      "geo_restrictions": "!IN",
+      "geo_restrictions": "",
       "localImageResource": "tolo_tv",
       "streamingUrlRefererq": "https://onetv202.app",
       "url": "https://tgn.bozztv.com/eshgtv-dvrfl05/gin-tolohd/index.m3u8",
@@ -6700,7 +6764,7 @@
       "description": "General",
       "country_code": "AF",
       "language_code": "fa",
-      "geo_restrictions": "!IN",
+      "geo_restrictions": "",
       "localImageResource": "lemar_tv",
       "streamingUrlReferer1": "https://onetv202.app",
       "url": "https://tgn.bozztv.com/eshgtv-dvrfl05/gin-lemar/index.m3u8",
@@ -6817,7 +6881,7 @@
       "description": "General",
       "country_code": "AF",
       "language_code": "fa",
-      "geo_restrictions": "!FR,UA,QA,US,IN",
+      "geo_restrictions": "",
       "localImageResource": "shamshad_afghan",
       "url": "https://5a1178b42cc03.streamlock.net/shamshadtelevision/shamshadtelevision/playlist.m3u8"
     },
@@ -6841,7 +6905,7 @@
       "description": "General",
       "country_code": "AF",
       "language_code": "fa",
-      "geo_restrictions": "!FR,UA,QA,US,IN",
+      "geo_restrictions": "",
       "localImageResource": "hasti_tv",
       "url": "https://live.hastitv.com/hls/livetv.m3u8"
     },
@@ -6852,7 +6916,7 @@
       "description": "General",
       "country_code": "AF",
       "language_code": "fa",
-      "geo_restrictions": "!FR,UA,QA,US,IN",
+      "geo_restrictions": "",
       "localImageResource": "bahar_tv",
       "url": "https://59d39900ebfb8.streamlock.net/bahartv/bahartv/playlist.m3u8"
     },
@@ -6865,7 +6929,7 @@
       "language_code": "fa",
       "geo_restrictions": "!IN",
       "localImageResource": "iman_tv",
-      "url": "https://live.relentlessinnovations.net:1936/imantv/imantv/playlist.m3u8"
+      "url": "https://afghantv.app/hls4/imantv/index.m3u8"
     },
     {
       "id": "3020",
@@ -6896,7 +6960,7 @@
       "description": "Sports",
       "country_code": "AF",
       "language_code": "fa",
-      "geo_restrictions": "!IN",
+      "geo_restrictions": "",
       "localImageResource": "solh_tv",
       "url": "https://stream.snexus.co/live/SN_WILDLIFE/index.m3u8"
     },
@@ -6936,38 +7000,6 @@
   ],
   "backup_tv": [
     {
-      "id": "40001",
-      "title": "Manoto TV (Backup)",
-      "title_b_fa": "من و تو (جایگزین)",
-      "description": "General",
-      "country_code": "IR",
-      "language_code": "fa",
-      "geo_restrictions": "",
-      "localImageResource": "manoto",
-      "localImageResourceNightMode": "manoto_night_mode",
-      "serverName": "Embedded",
-      "channelName": "manoto_backup_2",
-      "defaultSeekTimeDiff1": "14000",
-      "url": "https://www.aparatchii.com/iran-live-tv/farsi-entertainment-tv/manoto-live",
-      "maxBitRate": "900000",
-      "backupId": "80001"
-    },
-    {
-      "id": "80001",
-      "title": "Manoto TV (Backup 2)",
-      "title_b_fa": "من و تو (جایگزین ۲)",
-      "description": "General",
-      "country_code": "IR",
-      "language_code": "fa",
-      "geo_restrictions": "",
-      "localImageResource": "manoto",
-      "localImageResourceNightMode": "manoto_night_mode",
-      "serverName": "EmbeddedWebView",
-      "channelName": "manoto_backup",
-      "url": "https://persianleague.com/iran-live-tv/video/58-iran-international-live",
-      "backupId": "120001"
-    },
-    {
       "id": "40002",
       "title": "BBC Persian (Backup)",
       "title_b_fa": "بی بی سی فارسی (جایگزین)",
@@ -6979,7 +7011,8 @@
       "serverName": "EmbeddedWebView",
       "channelName": "bbc_persian_backup",
       "url": "https://persianleague.com/iran-live-tv/video/215-bbc-farsi",
-      "backupId": "80002"
+      "backupId": "80002",
+      "geo_restrictions": ""
     },
     {
       "id": "80002",
@@ -6994,7 +7027,8 @@
       "channelName": "bbc_persian_backup_2",
       "defaultSeekTimeDiff1": "14000",
       "url": "https://www.aparatchii.com/iran-live-tv/farsi-news-tv/bbc-farsi-live-tv",
-      "maxBitRate": "900000"
+      "maxBitRate": "900000",
+      "geo_restrictions": ""
     },
     {
       "id": "80003",
@@ -7007,7 +7041,8 @@
       "maxBitRate": "700000",
       "serverName": "Embedded",
       "channelName": "iran_int_backup_2",
-      "url": "https://www.persianleague.com/iran-live-tv/video/58-iran-international-live"
+      "url": "https://www.persianleague.com/iran-live-tv/video/58-iran-international-live",
+      "geo_restrictions": ""
     },
     {
       "id": "160003",
@@ -7039,7 +7074,8 @@
       "serverName": "EmbeddedWebView",
       "channelName": "voa_persian_backup",
       "url": "http://www.elahmad.com/tv/iran-tv-online.php?id=VoA",
-      "backupId": "4429"
+      "backupId": "4429",
+      "geo_restrictions": ""
     },
     {
       "id": "4429",
@@ -7049,7 +7085,8 @@
       "country_code": "IR",
       "language_code": "fa",
       "localImageResource": "voa_persian",
-      "url": "https://voa-ingest.akamaized.net/dash/live/2033877/tvmc07/manifest.mpd"
+      "url": "https://voa-ingest.akamaized.net/dash/live/2033877/tvmc07/manifest.mpd",
+      "geo_restrictions": ""
     },
     {
       "id": "42",
@@ -7059,7 +7096,8 @@
       "country_code": "IR",
       "language_code": "fa",
       "localImageResource": "caltex_music",
-      "url": "https://video.caltexmusic.com/hls/caltextv.m3u8"
+      "url": "https://video.caltexmusic.com/hls/caltextv.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "80018",
@@ -7072,7 +7110,8 @@
       "channelName": "itn_backup_2",
       "serverName": "EmbeddedWebView",
       "defaultSeekTimeDiff1": "14000",
-      "url": "https://www.aparatchii.com/iran-live-tv/farsi-entertainment-tv/itn-tv"
+      "url": "https://www.aparatchii.com/iran-live-tv/farsi-entertainment-tv/itn-tv",
+      "geo_restrictions": ""
     },
     {
       "id": "40043",
@@ -7082,8 +7121,7 @@
       "country_code": "IR",
       "language_code": "fa",
       "localImageResource": "four_u",
-      "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app/4uTV/index-0.m3u8?token=onetv202"
+      "url": "https://hls.4utv.live/hls/stream.m3u8"
     },
     {
       "id": "40020",
@@ -7093,8 +7131,7 @@
       "country_code": "IR",
       "language_code": "fa",
       "localImageResource": "ava_series",
-      "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app/AVASeries/index-0.m3u8?token=onetv202"
+      "url": "https://avaserieshls.wns.live/hls/stream.m3u8"
     },
     {
       "id": "40065",
@@ -7104,8 +7141,7 @@
       "country_code": "IR",
       "language_code": "fa",
       "localImageResource": "oxir_tv",
-      "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app/Oxir/index-0.m3u8?token=onetv202"
+      "url": "https://hls.oxir.live/hls/stream.m3u8"
     },
     {
       "id": "75",
@@ -7116,7 +7152,8 @@
       "language_code": "fa",
       "localImageResource": "farsi_tv",
       "maxBitRate": "2000000",
-      "url": "https://live.farsitv.us/live/stream.m3u8"
+      "url": "https://live.farsitv.us/live/stream.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "40064",
@@ -7127,7 +7164,8 @@
       "language_code": "fa",
       "localImageResource": "omid_iran",
       "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app/OmidEIran/index-0.m3u8?token=onetv202"
+      "url": "https://ca-rt.onetv.app/OmidEIran/index-0.m3u8?token=onetv202",
+      "geo_restrictions": ""
     },
     {
       "id": "80008",
@@ -7177,8 +7215,7 @@
       "language_code": "fa",
       "geo_restrictions": "!FR,UA",
       "localImageResource": "persiana_one",
-      "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app/PersianaPlus/index-0.m3u8?token=onetv202"
+      "url": "https://onehls.persiana.live/hls/stream.m3u8"
     },
     {
       "id": "40022",
@@ -7189,8 +7226,7 @@
       "language_code": "fa",
       "geo_restrictions": "!FR,UA",
       "localImageResource": "persiana_music",
-      "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app/PersianaMusic/index-0.m3u8?token=onetv202"
+      "url": "https://musichls.persiana.live/hls/stream.m3u8"
     },
     {
       "id": "40090",
@@ -7202,8 +7238,7 @@
       "geo_restrictions": "!FR,UA",
       "localImageResource": "persiana_nostalgia",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/persiana_nostalgia.png",
-      "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app/PersianaNostalgia/index-0.m3u8?token=onetv202"
+      "url": "https://noshls.persiana.live/hls/stream.m3u8"
     },
     {
       "id": "40100",
@@ -7215,8 +7250,7 @@
       "geo_restrictions": "!FR,UA",
       "localImageResource": "persiana_rap",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/persiana_rap.png",
-      "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app/PersianaRap/index-0.m3u8?token=onetv202"
+      "url": "https://raphls.persiana.live/hls/stream.m3u8"
     },
     {
       "id": "40026",
@@ -7227,8 +7261,7 @@
       "language_code": "fa",
       "geo_restrictions": "!FR,UA",
       "localImageResource": "persiana_iranian",
-      "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app/Persiana4/index-0.m3u8?token=onetv202"
+      "url": "https://irhls.persiana.live/hls/stream.m3u8"
     },
     {
       "id": "40025",
@@ -7239,8 +7272,7 @@
       "language_code": "fa",
       "geo_restrictions": "!FR,UA",
       "localImageResource": "persiana_family",
-      "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app/PersianaFamily/index-0.m3u8?token=onetv202"
+      "url": "https://familyhls.persiana.live/hls/stream.m3u8"
     },
     {
       "id": "40028",
@@ -7263,8 +7295,7 @@
       "language_code": "fa",
       "geo_restrictions": "!FR,UA",
       "localImageResource": "persiana_junior",
-      "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app/PersianaJunior/index-0.m3u8?token=onetv202"
+      "url": "https://junhls.persiana.live/hls/stream.m3u8"
     },
     {
       "id": "40089",
@@ -7276,10 +7307,7 @@
       "geo_restrictions": "!FR,UA",
       "localImageResource": "persiana_cinema_1",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/persiana_cinema_1.png",
-      "channelName": "persian_cinema",
-      "serverName": "EmbeddedWebView",
-      "defaultSeekTimeDiff1": "14000",
-      "url": "https://www.aparatchii.com/iran-live-tv/farsi-film-tv/persiana-cinema"
+      "url": "https://cinehls.persiana.live/hls/stream.m3u8"
     },
     {
       "id": "40056",
@@ -7289,8 +7317,7 @@
       "country_code": "IR",
       "language_code": "fa",
       "localImageResource": "maah_tv",
-      "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app/MaahTV/index-0.m3u8?token=onetv202"
+      "url": "https://hls.maahtv.live/hls/stream.m3u8"
     },
     {
       "id": "40055",
@@ -7301,7 +7328,8 @@
       "language_code": "fa",
       "localImageResource": "fx_tv",
       "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app:8443/FXTV/index-0.m3u8?token=onetv202"
+      "url": "https://ca-rt.onetv.app:8443/FXTV/index-0.m3u8?token=onetv202",
+      "geo_restrictions": ""
     },
     {
       "id": "40079",
@@ -7314,7 +7342,8 @@
       "localImageResourceNightMode": "family_24_tv_night_mode",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/family_24_tv.png",
       "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app:8443/PrimaTV/index-0.m3u8?token=onetv202"
+      "url": "https://ca-rt.onetv.app:8443/PrimaTV/index-0.m3u8?token=onetv202",
+      "geo_restrictions": ""
     },
     {
       "id": "40093",
@@ -7328,7 +7357,8 @@
       "channelName": "iran_e_farda_backup",
       "serverName": "EmbeddedWebView",
       "defaultSeekTimeDiff1": "14000",
-      "url": "https://www.aparatchii.com/iran-live-tv/politics-live-tv/iran-e-farda"
+      "url": "https://www.aparatchii.com/iran-live-tv/politics-live-tv/iran-e-farda",
+      "geo_restrictions": ""
     },
     {
       "id": "40104",
@@ -7341,7 +7371,8 @@
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/iran_aryaee.png",
       "channelName": "channel_yek",
       "serverName": "EmbeddedWebView",
-      "url": "http://www.elahmad.com/tv/iran-tv-online.php?id=IranEAryaee"
+      "url": "http://www.elahmad.com/tv/iran-tv-online.php?id=IranEAryaee",
+      "geo_restrictions": ""
     },
     {
       "id": "40094",
@@ -7445,7 +7476,7 @@
       "httpReadTimeout": "1000",
       "url": "https://sepehrtv.ir/live/tv1",
       "maxBitRate": "1200000",
-      "backupUrl": "https://ncdn.telewebion.net/tv1/live/playlist.m3u8"
+      "backupUrl": "https://ncdn.telewebion.ir/tv1/live/playlist.m3u8"
     },
     {
       "id": "41021",
@@ -7464,7 +7495,7 @@
       "httpReadTimeout": "1000",
       "url": "https://sepehrtv.ir/live/tv2",
       "maxBitRate": "1200000",
-      "backupUrl": "https://ncdn.telewebion.net/tv2/live/playlist.m3u8"
+      "backupUrl": "https://ncdn.telewebion.ir/tv2/live/playlist.m3u8"
     },
     {
       "id": "41023",
@@ -7483,7 +7514,7 @@
       "httpReadTimeout": "1000",
       "url": "https://sepehrtv.ir/live/tv4",
       "maxBitRate": "1200000",
-      "backupUrl": "https://ncdn.telewebion.net/tv4/live/playlist.m3u8"
+      "backupUrl": "https://ncdn.telewebion.ir/tv4/live/playlist.m3u8"
     },
     {
       "id": "41024",
@@ -7502,7 +7533,7 @@
       "httpReadTimeout": "1000",
       "url": "https://sepehrtv.ir/live/tv5",
       "maxBitRate": "1200000",
-      "backupUrl": "https://ncdn.telewebion.net/tehran/live/playlist.m3u8"
+      "backupUrl": "https://ncdn.telewebion.ir/tehran/live/playlist.m3u8"
     },
     {
       "id": "41025",
@@ -7522,7 +7553,7 @@
       "httpReadTimeout": "1000",
       "url": "https://sepehrtv.ir/live/irinn",
       "maxBitRate": "1200000",
-      "backupUrl": "https://ncdn.telewebion.net/irinn/live/playlist.m3u8"
+      "backupUrl": "https://ncdn.telewebion.ir/irinn/live/playlist.m3u8"
     },
     {
       "id": "41036",
@@ -7560,7 +7591,7 @@
       "httpReadTimeout": "1000",
       "url": "https://sepehrtv.ir/live/tamasha",
       "maxBitRate": "1200000",
-      "backupUrl": "https://ncdn.telewebion.net/hdtest/live/playlist.m3u8"
+      "backupUrl": "https://ncdn.telewebion.ir/hdtest/live/playlist.m3u8"
     },
     {
       "id": "41028",
@@ -7579,7 +7610,7 @@
       "httpReadTimeout": "1000",
       "url": "https://sepehrtv.ir/live/Nasim",
       "maxBitRate": "1200000",
-      "backupUrl": "https://ncdn.telewebion.net/nasim/live/playlist.m3u8"
+      "backupUrl": "https://ncdn.telewebion.ir/nasim/live/playlist.m3u8"
     },
     {
       "id": "41050",
@@ -7599,7 +7630,7 @@
       "httpReadTimeout": "1000",
       "url": "https://sepehrtv.ir/live/amouzesh",
       "maxBitRate": "1200000",
-      "backupUrl": "https://ncdn.telewebion.net/amouzesh/live/playlist.m3u8"
+      "backupUrl": "https://ncdn.telewebion.ir/amouzesh/live/playlist.m3u8"
     },
     {
       "id": "41051",
@@ -7618,7 +7649,7 @@
       "httpReadTimeout": "1000",
       "url": "https://sepehrtv.ir/live/ifilmfa",
       "maxBitRate": "1200000",
-      "backupUrl": "https://ncdn.telewebion.net/ifilm/live/playlist.m3u8"
+      "backupUrl": "https://ncdn.telewebion.ir/ifilm/live/playlist.m3u8"
     },
     {
       "id": "41094",
@@ -7691,7 +7722,7 @@
       "httpReadTimeout": "1000",
       "url": "https://sepehrtv.ir/live/mostanad",
       "maxBitRate": "1200000",
-      "backupUrl": "https://ncdn.telewebion.net/mostanad/live/playlist.m3u8"
+      "backupUrl": "https://ncdn.telewebion.ir/mostanad/live/playlist.m3u8"
     },
     {
       "id": "41054",
@@ -7710,7 +7741,7 @@
       "httpReadTimeout": "1000",
       "url": "https://sepehrtv.ir/live/namayesh",
       "maxBitRate": "1200000",
-      "backupUrl": "https://ncdn.telewebion.net/namayesh/live/playlist.m3u8"
+      "backupUrl": "https://ncdn.telewebion.ir/namayesh/live/playlist.m3u8"
     },
     {
       "id": "41032",
@@ -7873,7 +7904,7 @@
       "httpReadTimeout": "1000",
       "url": "https://sepehrtv.ir/live/jam",
       "maxBitRate": "1200000",
-      "backupUrl": "https://ncdn.telewebion.net/jam/live/playlist.m3u8"
+      "backupUrl": "https://ncdn.telewebion.ir/jam/live/playlist.m3u8"
     },
     {
       "id": "41030",
@@ -7929,7 +7960,7 @@
       "httpReadTimeout": "1000",
       "url": "https://sepehrtv.ir/live/jjtvn1",
       "maxBitRate": "1200000",
-      "backupUrl": "https://ncdn.telewebion.net/jjtv1/live/playlist.m3u8"
+      "backupUrl": "https://ncdn.telewebion.ir/jjtv1/live/playlist.m3u8"
     },
     {
       "id": "41034",
@@ -7949,7 +7980,7 @@
       "httpReadTimeout": "1000",
       "url": "https://sepehrtv.ir/live/jjtvn2",
       "maxBitRate": "1200000",
-      "backupUrl": "https://ncdn.telewebion.net/jjtv2/live/playlist.m3u8"
+      "backupUrl": "https://ncdn.telewebion.ir/jjtv2/live/playlist.m3u8"
     },
     {
       "id": "41035",
@@ -7969,7 +8000,7 @@
       "httpReadTimeout": "1000",
       "url": "https://sepehrtv.ir/live/jjtvn1",
       "maxBitRate": "1200000",
-      "backupUrl": "https://ncdn.telewebion.net/jjtv3/live/playlist.m3u8"
+      "backupUrl": "https://ncdn.telewebion.ir/jjtv3/live/playlist.m3u8"
     },
     {
       "id": "2020",
@@ -7985,51 +8016,9 @@
       "backupId": "41020"
     },
     {
-      "id": "81022",
-      "title": "IRIB 3 (Backup 2)",
-      "title_b_fa": "شبکه سه (جایگزین ۲)",
-      "localImageResource": "irib_3",
-      "description": "General",
-      "tags": "Sport",
-      "country_code": "IR",
-      "language_code": "fa",
-      "channelName": "irib_3_backup",
-      "serverName": "EmbeddedWebView",
-      "defaultSeekTimeDiff1": "14000",
-      "url": "https://www.aparatchii.com/iran-live-tv/farsi-irib-tv/irib3-live",
-      "backupId": "200010221"
-    },
-    {
-      "id": "121022",
-      "title": "IRIB 3 (Backup 3)",
-      "title_b_fa": "شبکه سه (جایگزین ۳)",
-      "description": "General",
-      "tags": "Sport",
-      "country_code": "IR",
-      "language_code": "fa",
-      "localImageResource": "irib_3",
-      "serverName": "EmbeddedWebView",
-      "channelName": "irib_3_backup_4",
-      "url": "https://www.persianleague.com/iran-live-tv/video/11-shabakeh-3"
-    },
-    {
-      "id": "81026",
+      "id": "121026",
       "title": "Varzesh (Backup 3)",
       "title_b_fa": "ورزش (جایگزین ۳)",
-      "localImageResource": "irib_varzesh",
-      "description": "Sports",
-      "country_code": "IR",
-      "language_code": "fa",
-      "geo_restrictions": "!IN",
-      "channelName": "varzesh_backup",
-      "serverName": "EmbeddedWebView",
-      "url": "https://www.persianleague.com/iran-live-tv/video/12-live-varzesh-tv",
-      "backupId": "121026"
-    },
-    {
-      "id": "121026",
-      "title": "Varzesh (Backup 4)",
-      "title_b_fa": "ورزش (جایگزین ۴)",
       "description": "Sports",
       "country_code": "IR",
       "language_code": "fa",
@@ -8038,7 +8027,7 @@
       "serverName": "EmbeddedWebView",
       "channelName": "varzesh_backup_4",
       "defaultSeekTimeDiff1": "14000",
-      "url": "https://www.aparatchii.com/iran-live-tv/farsi-irib-tv/irib-varzesh-live-tv"
+      "url": "https://www.aparatchii.com/irib-live-tv/irib-varzesh-live-tv"
     },
     {
       "id": "99",
@@ -8047,7 +8036,7 @@
       "description": "Sports",
       "country_code": "IR",
       "language_code": "fa",
-      "geo_restrictions": "!FR,UA,QA,US,IN",
+      "geo_restrictions": "",
       "localImageResource": "persiana_sports_2",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/persiana_sports_2.png",
       "streamingUrlReferer": "http://sport.persiana.live/",
@@ -8098,9 +8087,7 @@
       "country_code": "IQ",
       "language_code": "ku",
       "localImageResource": "kurdsat_tv",
-      "channelName": "kurdsat_backup",
-      "serverName": "EmbeddedWebView",
-      "url": "https://ku.karwan.tv/kurdsat-tv.html"
+      "url": "https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8"
     },
     {
       "id": "80303",
@@ -8125,7 +8112,8 @@
       "streamingUrlOrigin": "http://www.elahmad.com",
       "channelName": "kurdmaxShow_backup",
       "serverName": "EmbeddedWebView",
-      "url": "http://www.elahmad.com/tv/kurdish-tv-online.php?id=KurdmaxShow"
+      "url": "http://www.elahmad.com/tv/kurdish-tv-online.php?id=KurdmaxShow",
+      "geo_restrictions": ""
     },
     {
       "id": "8304",
@@ -8138,7 +8126,8 @@
       "streamingUrlUserAgent": "",
       "channelName": "kurdmaxShow_backup2",
       "serverName": "EmbeddedWebView",
-      "url": "http://ku.karwan.tv/kurdmax-show-tv.html"
+      "url": "http://ku.karwan.tv/kurdmax-show-tv.html",
+      "geo_restrictions": ""
     },
     {
       "id": "4312",
@@ -8152,7 +8141,8 @@
       "streamingUrlOrigin": "http://www.elahmad.com",
       "channelName": "GaliKurdistan_backup",
       "serverName": "EmbeddedWebView",
-      "url": "http://www.elahmad.com/tv/kurdish-tv-online.php?id=GaliKurdistan"
+      "url": "http://www.elahmad.com/tv/kurdish-tv-online.php?id=GaliKurdistan",
+      "geo_restrictions": ""
     },
     {
       "id": "4313",
@@ -8163,7 +8153,8 @@
       "streamingUrkUserAgent": "",
       "channelName": "kurd_channel_backup",
       "serverName": "EmbeddedWebView",
-      "url": "https://ku.karwan.tv/kurd-channel.html"
+      "url": "https://ku.karwan.tv/kurd-channel.html",
+      "geo_restrictions": ""
     },
     {
       "id": "4333",
@@ -8174,11 +8165,8 @@
       "language_code": "ku",
       "localImageResource": "jin_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/jin_tv.png",
-      "streamingUrlReferer": "http://www.elahmad.com",
       "streamingUrlOrigin": "http://www.elahmad.com",
-      "channelName": "jin_tv_backup",
-      "serverName": "EmbeddedWebView",
-      "url": "http://www.elahmad.com/tv/iran-tv-online.php?id=JinTV"
+      "url": "https://live.jintv.org:443/medialive/jintv.m3u8"
     },
     {
       "id": "4332",
@@ -8189,9 +8177,7 @@
       "language_code": "ku",
       "localImageResource": "ronahi_tv",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/ronahi_tv.png",
-      "channelName": "ronahi_tv_backup",
-      "serverName": "EmbeddedWebView",
-      "url": "http://www.elahmad.com/tv/iran-tv-online.php?id=Ronahi"
+      "url": "https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8"
     },
     {
       "id": "4315",
@@ -8202,9 +8188,7 @@
       "language_code": "ar",
       "localImageResource": "zagros_tv",
       "streamingUrkUserAgent": "",
-      "channelName": "ZagrosTv_backup",
-      "serverName": "EmbeddedWebView",
-      "url": "https://ku.karwan.tv/zagros-tv.html"
+      "url": "https://5a3ed7a72ed4b.streamlock.net/zagrostv/SMIL:myStream.smil/playlist.m3u8"
     },
     {
       "id": "44622",
@@ -8217,45 +8201,6 @@
       "serverName": "EmbeddedWebView",
       "channelName": "a_tv_backup_2",
       "url": "https://www.canlitv.me/atv-canli-kesintisiz"
-    },
-    {
-      "id": "4603",
-      "title": "Show TV (Backup)",
-      "title_b_fa": "شو تی وی (جایگزین)",
-      "description": "General",
-      "country_code": "TR",
-      "language_code": "tr",
-      "localImageResource": "showtv",
-      "channelName": "showtv_backup",
-      "serverName": "Embedded",
-      "streamingUrlExpireTime": "200",
-      "url": "https://www.youtube.com/watch?v=ouuCjEjyKVI"
-    },
-    {
-      "id": "4604",
-      "title": "Show Max (Backup)",
-      "title_b_fa": "شو ماکس (جایگزین)",
-      "description": "General",
-      "country_code": "TR",
-      "language_code": "tr",
-      "localImageResource": "showmax",
-      "serverName": "Embedded",
-      "channelName": "showmax_backup",
-      "streamingUrlExpireTime": "200",
-      "url": "https://www.youtube.com/watch?v=Y3vGHFrsqrs"
-    },
-    {
-      "id": "4605",
-      "title": "Show Turk (Backup)",
-      "title_b_fa": "شو ترک (جایگزین)",
-      "description": "General",
-      "country_code": "TR",
-      "language_code": "tr",
-      "localImageResource": "showturk",
-      "channelName": "showturk_backup",
-      "serverName": "Embedded",
-      "streamingUrlExpireTime": "200",
-      "url": "https://www.youtube.com/watch?v=XnvS-RZa4Qw"
     },
     {
       "id": "4649",
@@ -8294,19 +8239,6 @@
       "url": "https://www.canlitv.vin/trt-spor-yildiz"
     },
     {
-      "id": "4639",
-      "title": "CNN Turk (backcup)",
-      "title_b_fa": "سی ان ان  ترک (جایگزین)",
-      "description": "News",
-      "country_code": "TR",
-      "language_code": "tr",
-      "localImageResource": "cnn_turk",
-      "serverName": "Embedded",
-      "channelName": "cnn_turk_backup",
-      "streamingUrlExpireTime": "200",
-      "url": "https://www.youtube.com/watch?v=X_EWYemclKA"
-    },
-    {
       "id": "4623",
       "title": "Flash TV (Backup)",
       "title_b_fa": "فلاش تی وی (جایگزین)",
@@ -8314,7 +8246,8 @@
       "country_code": "TR",
       "language_code": "tr",
       "localImageResource": "flash_tv",
-      "url": "https://stream.guventechnology.com:19360/flashtv/flashtv.m3u8"
+      "url": "https://stream.guventechnology.com:19360/flashtv/flashtv.m3u8",
+      "geo_restrictions": ""
     },
     {
       "id": "4614",
@@ -8402,7 +8335,8 @@
       "localImageResource": "kanal_avrupa",
       "channelName": "kanal_avrupa",
       "serverName": "EmbeddedWebView",
-      "url": "https://www.canlitvizle.life/kanal-avrupa"
+      "url": "https://www.canlitvizle.life/kanal-avrupa",
+      "geo_restrictions": ""
     },
     {
       "id": "4669",
@@ -8424,7 +8358,8 @@
       "title_b_fa": "ینتراز تی وی",
       "description": "General",
       "localImageResource": "interaz_tv",
-      "url": "http://yayin.netradyom.com:1935/live/interaz/playlist.m3u8"
+      "url": "http://yayin.netradyom.com:1935/live/interaz/playlist.m3u8",
+      "geo_restrictions": ""
     }
   ],
   "irib_telwebion_tv": [],
@@ -8440,8 +8375,7 @@
       "localImageResource": "persiana_sports_2",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/persiana_sports_2.png",
       "streamingUrlReferer": "https://onetv202.app",
-      "url": "https://ca-rt.onetv.app/persiana_sport/index.m3u8",
-      "backupId": "106"
+      "url": "https://ca-rt.onetv.app/persiana_sport/index.m3u8"
     },
     {
       "id": "62",
@@ -8517,20 +8451,6 @@
       "channelName": "startv_backup",
       "url": "https://tv.ecanlitvizle.video/star-tv-canli-izle-10/",
       "url2": "https://tv.ecanlitvizle.video/embed.php?kanal=star-tv-canli-izle-10"
-    },
-    {
-      "id": "655",
-      "title": "NTV",
-      "title_b_fa": "ان تی وی",
-      "description": "News",
-      "country_code": "TR",
-      "language_code": "tr",
-      "localImageResource": "ntv_turk",
-      "channelName": "ntv_turk",
-      "streamingUrlExpireTime": "200",
-      "serverName": "Embedded",
-      "url": "https://www.youtube.com/watch?v=-RORLrBwJD0",
-      "backupId": "4655"
     },
     {
       "id": "4655",
@@ -8886,7 +8806,7 @@
       "title_b_fa": "سی بی اس نیوز",
       "description": "News",
       "localImageResource": "cbs_news",
-      "url": "https://cbsnewshd-lh.akamaihd.net/i/CBSNHD_7@199302/master.m3u8"
+      "url": "https://cbsn-us-vtt.cbsnstream.cbsnews.com/out/v1/ef868690d34144509eda696884bf1619/master.m3u8"
     },
     {
       "id": "70",
@@ -9296,17 +9216,6 @@
       "serverName": "",
       "streamingUrlReferer": "https://eplayer.click/",
       "url": ""
-    },
-    {
-      "id": "6029",
-      "title": "",
-      "description": "",
-      "localImageResource": "user_channel_29",
-      "channelName": "",
-      "serverName": "",
-      "streamingUrlReferer": "https://eplayer.click/",
-      "url0": "https://tv.ensonhaber.com/tv/tr/startv/index.m3u8",
-      "url": "http://free.fullspeed.tv/iptv-query?streaming-ip=https://www.youtube.com/@StarTVResmi/live"
     },
     {
       "id": "6030",
@@ -11566,6 +11475,54 @@
       "localImageResource": "setting_add_m3u_list",
       "localImageResourceNightMode": "setting_add_m3u_list_night_mode",
       "remoteImageResource": "https://cdnw-onetv.github.io/logo/setting_add_m3u_list.png",
+      "description": ""
+    },
+    {
+      "id": "2214",
+      "title": "Video Quality",
+      "title_b_fa": "کیفیت پخش",
+      "title_b_ku": "کوالێتی پەخش",
+      "title_b_tr": "Video Kalitesi",
+      "title_b_ar": "جودة الفيديو",
+      "title_b_lrc": "کیفیت پشک",
+      "localImageResource": "setting_video_quality",
+      "localImageResourceNightMode": "setting_video_quality_night_mode",
+      "description": ""
+    },
+    {
+      "id": "2215",
+      "title": "Channel Data",
+      "title_b_fa": "داده های کانال",
+      "title_b_ku": "زانیاریی کەناڵەکان",
+      "title_b_tr": "Kanal Verileri",
+      "title_b_ar": "بيانات القنوات",
+      "title_b_lrc": "داتای کەناڵ",
+      "localImageResource": "setting_channel_data",
+      "localImageResourceNightMode": "setting_channel_data_night_mode",
+      "description": ""
+    },
+    {
+      "id": "2216",
+      "title": "Share",
+      "title_b_fa": "اشتراک گذاری",
+      "title_b_ku": "هاوبەشکردن",
+      "title_b_tr": "Paylaş",
+      "title_b_ar": "مشاركة",
+      "title_b_lrc": "هاوبەشکردن",
+      "localImageResource": "setting_share",
+      "localImageResourceNightMode": "setting_share_night_mode",
+      "description": ""
+    },
+    {
+      "id": "2217",
+      "title": "Backup & Restore",
+      "title_b_fa": "پشتیبان‌گیری و بازیابی",
+      "title_b_ku": "باکئەپ و ڕیستۆر",
+      "title_b_tr": "Yedekle ve Geri Yükle",
+      "title_b_ar": "النسخ الاحتياطي والاستعادة",
+      "title_b_lrc": "پشتیبان و ڕیستۆر",
+      "localImageResource": "setting_backup",
+      "localImageResourceNightMode": "setting_backup_night_mode",
       "description": ""
     },
     {
